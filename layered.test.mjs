@@ -1,8 +1,11 @@
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readFileSync,existsSync} from 'node:fs';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import * as THREE from 'three';
 const root=new URL('./public/scenes/harbor/layered/',import.meta.url);
+// The legacy reconstruction package stays local due to size and unresolved
+// component/model permissions. Run the original full test whenever it exists.
+if(!existsSync(root)){console.log('SKIP local-only layered reconstruction: excluded from publication');process.exit(0);}
 const meta=JSON.parse(readFileSync(new URL('metadata.json',root)));
 assert.equal(meta.vertices,2125321);assert.equal(meta.triangles,8428790);
 assert.equal(meta.sourceSHA256,'b4fd61efbf62f59a9bbd794223bc9b35c9d4c6dddf616a983ad89d066239eda8');
