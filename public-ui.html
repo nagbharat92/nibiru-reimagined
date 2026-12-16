@@ -1,6 +1,33 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>NiBiRu · Harbor</title><link rel="stylesheet" href="/src/style.css"><link rel="stylesheet" href="/src/sampling.css"><link rel="stylesheet" href="/src/inspector-hierarchy.css"><link rel="stylesheet" href="/src/environment-ui.css"><link rel="stylesheet" href="/src/public-ui.css"></head><body data-public-experience="true" data-developer="false">
-<main id="playground" aria-label="Harbor public UI playground">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/public/favicon/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="32x32" href="/public/favicon/favicon-32.png"><title>NiBiRu — Fan Art</title><link rel="stylesheet" href="/src/style.css"><link rel="stylesheet" href="/src/sampling.css"><link rel="stylesheet" href="/src/inspector-hierarchy.css"><link rel="stylesheet" href="/src/environment-ui.css"><link rel="stylesheet" href="/src/public-ui.css"><style>
+body[data-loading]:not([data-loading="ready"]) #playground{visibility:hidden;pointer-events:none}
+body[data-loading="revealing"] #playground{visibility:visible}
+#release-loader{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#191c1c;color:#fff}
+#release-loader[hidden]{display:none}
+#release-wordmark{position:relative;width:112px}
+#release-loader .signature{position:relative;top:auto;left:auto;margin:0;text-shadow:none}
+#release-loader .loading-base{color:#626665}
+#release-loader .loading-white{position:absolute;inset:0;color:#fff;clip-path:inset(0 calc(100% - var(--loading-progress,0%)) 0 0);transition:clip-path 240ms ease-out}
+#release-loader[data-stage="waiting"] .loading-white{clip-path:none;animation:wordmark-wait 2200ms ease-in-out infinite}
+@keyframes wordmark-wait{0%,100%{opacity:.08}50%{opacity:.65}}
+#release-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#release-retry{position:absolute;top:calc(50% + 64px);left:50%;transform:translateX(-50%);border:0;background:none;color:#b6bcba;font:12px sans-serif;padding:10px;cursor:pointer}
+#release-retry:focus-visible{outline:1px solid #b6bcba;outline-offset:2px}
+</style></head><body data-public-experience="true" data-developer="false" data-loading="loading">
+<section id="release-loader" data-stage="waiting" aria-label="Loading Harbor" aria-busy="true">
+<div id="release-wordmark" role="progressbar" aria-label="Harbor initialization" aria-valuemin="0" aria-valuemax="5">
+<div class="signature loading-base" aria-hidden="true"><span>NiBiRu</span><small>fan art</small></div>
+<div class="signature loading-white" aria-hidden="true"><span>NiBiRu</span><small>fan art</small></div>
+</div>
+<span id="release-status" class="sr-only" role="status">Loading Harbor…</span>
+<button id="release-retry" type="button" hidden onclick="location.reload()">Retry</button>
+</section>
+<script>
+window.nibiruLoadingFailure=function(){var loader=document.getElementById('release-loader');if(document.body.dataset.loading==='ready')return;loader.dataset.stage='failed';loader.setAttribute('aria-busy','false');document.body.dataset.loading='failed';document.getElementById('release-status').textContent='Harbor could not load. Please retry.';document.getElementById('release-retry').hidden=false;};
+document.addEventListener('keydown',function(event){if(document.body.dataset.loading!=='ready'&&event.target.id!=='release-retry'){event.preventDefault();event.stopImmediatePropagation();}},true);
+document.getElementById('release-loader').addEventListener('keydown',function(event){event.stopPropagation();});
+</script>
+<main id="playground" aria-label="Harbor public UI playground" inert aria-hidden="true">
 <div id="lab"><section id="view"><div id="frame"><canvas id="environment" aria-label="Living Harbor photograph"></canvas><canvas id="reconstruction" style="display:none"></canvas><canvas id="layered" style="display:none"></canvas><canvas id="calibration-overlay"></canvas><canvas id="geometry"></canvas></div><nav id="nodes" aria-label="Developer inspection modes" hidden></nav></section><aside id="inspector" aria-label="Full developer inspector" hidden><section id="global"><h2>Scene</h2><label class="field">Environment<select id="scene"></select></label><button id="present">Presentation <kbd>P</kbd></button></section><section id="context"></section><footer id="status" role="status">Loading Harbor…</footer></aside></div>
 <div id="comparison" hidden><div class="checker"></div><img id="comparison-image" alt="Selected technical layer"><canvas id="public-overlay" aria-label="Spatial inspection overlay" hidden></canvas></div>
 <div id="wipe" hidden role="slider" tabindex="0" aria-label="Comparison position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span>‹ ›</span></div>
@@ -9,4 +36,4 @@
 <nav id="technical" aria-label="Technical layers"></nav>
 <aside id="design-inspector" hidden aria-label="Playground inspector"><header><div><small>PUBLIC UI STUDY</small><h1>Visual settings</h1></div><button id="hide-inspector" class="plain" aria-label="Hide playground inspector">×</button></header><div id="settings"></div><section class="preview"><h2>Preview</h2><div class="segmented"><button id="day" aria-pressed="true">Daylight</button><button id="night" aria-pressed="false">Night</button></div><button id="reset" class="action">Reset visual settings</button><button id="copy" class="action strong">Copy Attributes</button><p id="feedback" role="status">Static photographs · local states only</p></section></aside>
 <p id="public-status" role="status" class="sr-only">Loading Harbor…</p><div id="asset-error" role="alert" hidden>Could not load a Harbor asset. Reload the playground to retry.</div>
-</main><script type="importmap">{"imports":{"@recast-navigation/core":"/src/vendor/recast-core.js","@recast-navigation/wasm":"/node_modules/@recast-navigation/wasm/dist/recast-navigation.wasm-compat.js","three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/","three-procedural-locomotion":"/node_modules/three-procedural-locomotion/dist/index.js"}}</script><script type="module" src="/src/public-ui.js"></script></body></html>
+</main><script type="importmap">{"imports":{"@recast-navigation/core":"/src/vendor/recast-core.js","@recast-navigation/wasm":"/node_modules/@recast-navigation/wasm/dist/recast-navigation.wasm-compat.js","three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/","three-procedural-locomotion":"/node_modules/three-procedural-locomotion/dist/index.js"}}</script><script type="module" src="/src/public-ui.js" onerror="window.nibiruLoadingFailure()"></script></body></html>

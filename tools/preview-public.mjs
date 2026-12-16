@@ -4,7 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../dist/',import.meta.url));
 const base='/nibiru-reimagined/';
-const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.glb':'model/gltf-binary','.wasm':'application/wasm','.ttf':'font/ttf','.txt':'text/plain','.md':'text/plain'};
+const mime={'.ico':'image/x-icon','.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.glb':'model/gltf-binary','.wasm':'application/wasm','.ttf':'font/ttf','.txt':'text/plain','.md':'text/plain'};
 const port=Number(process.env.PORT||5197);
 const server=http.createServer(async(req,res)=>{try{
  const url=new URL(req.url,'http://localhost');
