@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>three-procedural-locomotion — Lab</title>
+    <!-- Vercel Web Analytics: lo añade el build (vite.config.ts), no el desarrollo -->
+    <script type="module" crossorigin src="/lab/assets/index-ebuqk6b0.js"></script>
+    <link rel="stylesheet" crossorigin href="/lab/assets/index-DkyrqXkh.css">
+    <script defer src="/_vercel/insights/script.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- Textos: el español está aquí; los data-i18n* apuntan a su versión en inglés (lab/i18n.ts). -->
+
+    <!-- Barra superior: modo, render, estado del rig, idioma y paneles -->
+    <header id="topbar">
+      <span class="brand">▌PROCEDURAL LOCOMOTION LAB</span>
+      <div class="segmented" id="mode-seg" role="tablist" aria-label="Modo" data-i18n-aria-label="mode">
+        <button type="button" data-mode="ik" disabled>IK</button>
+        <button type="button" data-mode="foot" disabled data-i18n="mode.foot">Pies</button>
+        <button type="button" data-mode="walk" disabled data-i18n="mode.walk">Caminar</button>
+      </div>
+      <!-- El código lee el modo de este select; los botones de arriba lo cambian. -->
+      <select id="mode" hidden disabled>
+        <option value="ik" data-i18n="mode.option.ik">IK manual</option>
+        <option value="foot">Foot placement</option>
+        <option value="walk" data-i18n="mode.option.walk">Caminar (pasos)</option>
+      </select>
+      <select id="model-select" title="Modelo del Laboratorio" aria-label="Modelo" data-i18n-title="model.select" data-i18n-aria-label="model"></select>
+      <span id="topbar-status" class="dim" data-i18n="loading">Cargando…</span>
+      <span class="spacer"></span>
+      <span id="render-led" class="led-label"><span class="led"></span>Render</span>
+      <div class="popover-anchor">
+        <button type="button" id="rig-badge" class="badge" aria-expanded="false" aria-controls="rig-pop">
+          <span class="led"></span>Rig
+        </button>
+        <div id="rig-pop" class="popover" hidden>
+          <div id="rig-status"></div>
+        </div>
+      </div>
+      <nav class="topbar-links" aria-label="Enlaces" data-i18n-aria-label="links">
+        <a href="/es/docs/introduction" target="_blank" rel="noopener" data-i18n-href="links.docs.href">Docs</a>
+        <a href="https://github.com/PabloMesquida/three-procedural-locomotion" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <div class="segmented small" id="lang-seg" role="group" aria-label="Idioma" data-i18n-aria-label="language">
+        <button type="button" data-lang="es" title="Español">ES</button>
+        <button type="button" data-lang="en" title="English">EN</button>
+      </div>
+      <button type="button" id="toggle-panels" title="Ocultar o mostrar los paneles (H)" data-i18n-title="panels.title" data-i18n-html="panels">Paneles <kbd>H</kbd></button>
+    </header>
+
+    <!-- Panel izquierdo: control por secciones -->
+    <aside id="panel" class="panel">
+      <!-- IK manual -->
+      <fieldset id="ik-panel" class="mode-panel" disabled>
+        <legend data-i18n="ik.legend">IK manual · Two-Bone</legend>
+        <label class="check"><input type="checkbox" id="toggle-ik" checked /> <span data-i18n="ik.on">IK activo</span></label>
+        <label class="check"><input type="checkbox" id="toggle-ik-debug" checked /> <span data-i18n="ik.debug">Debug IK (target, pole, cadena)</span></label>
+        <label class="check"><input type="checkbox" id="toggle-ik-animate" /> <span data-i18n="ik.animate">Animar targets</span></label>
+        <label class="field"><span data-i18n="ik.gizmo">Mover con gizmo</span>
+          <select id="ik-handle">
+            <option value="" data-i18n="ik.none">— ninguno —</option>
+            <option value="left-target" data-i18n="ik.leftTarget">Izq · target (tobillo)</option>
+            <option value="left-pole" data-i18n="ik.leftPole">Izq · pole (rodilla)</option>
+            <option value="right-target" data-i18n="ik.rightTarget">Der · target (tobillo)</option>
+            <option value="right-pole" data-i18n="ik.rightPole">Der · pole (rodilla)</option>
+          </select>
+        </label>
+        <button id="ik-reset" type="button" data-i18n="ik.reset">Resetear targets</button>
+        <div id="ik-status" class="readout-block"></div>
+      </fieldset>
+
+      <!-- Foot placement -->
+      <fieldset id="foot-panel" class="mode-panel" hidden>
+        <legend>Foot placement</legend>
+        <label class="field"><span data-i18n="foot.offset">Desplazar personaje (X)</span>
+          <input type="range" id="foot-offset-x" min="-2" max="2" step="0.01" value="0" />
+        </label>
+        <label class="check"><input type="checkbox" id="toggle-foot-animate" /> <span data-i18n="foot.animate">Animar recorrido</span></label>
+        <label class="check"><input type="checkbox" id="toggle-foot-debug" checked /> <span data-i18n="foot.debug">Debug (raycasts, normales, targets)</span></label>
+        <div id="foot-status" class="readout-block"></div>
+      </fieldset>
+
+      <!-- Caminar -->
+      <div id="walk-panel" class="mode-panel" hidden>
+        <details class="section" open>
+          <summary data-i18n="walk.movement">Movimiento</summary>
+          <div class="slider-row">
+            <span data-i18n="walk.speed">Velocidad</span>
+            <input type="range" id="walk-speed" min="0" max="3" step="0.01" value="0" />
+            <span class="value"><span id="walk-speed-value">0.00</span> m/s</span>
+          </div>
+          <div class="slider-row">
+            <span data-i18n="walk.heading">Rumbo</span>
+            <input type="range" id="walk-heading" min="-180" max="180" step="1" value="0" />
+            <span class="value"><span id="walk-heading-value">0</span>°</span>
+          </div>
+          <div class="button-row">
+            <button id="turn-left" type="button" title="Girar 90° a la izquierda" data-i18n-title="walk.turnLeft">↺ 90°</button>
+            <button id="turn-right" type="button" title="Girar 90° a la derecha" data-i18n-title="walk.turnRight">↻ 90°</button>
+            <button id="walk-jump" type="button" title="Saltar (barra espaciadora)" data-i18n-title="walk.jump.title" data-i18n-html="walk.jump">Saltar <kbd>␣</kbd></button>
+          </div>
+          <div class="button-row">
+            <label class="check toggle-button" title="Agacharse (tecla C)" data-i18n-title="walk.crouch.title"><input type="checkbox" id="toggle-crouch" /> <span data-i18n-html="walk.crouch">Agachar <kbd>C</kbd></span></label>
+            <button id="walk-scenario" type="button" title="Recorre todo el escenario en línea recta: pórtico, escalera, rellano, rampa, tierra con piedras y puerta" data-i18n-title="walk.scenario.title" data-i18n="walk.scenario">Ruta de prueba</button>
+          </div>
+          <div class="button-row">
+            <label class="check toggle-button" title="Al pasar, el personaje toca con la mano las paredes, columnas y barandas del recorrido (touchables)" data-i18n-title="walk.touch.title"><input type="checkbox" id="toggle-touch" checked /> <span data-i18n="walk.touch">Tocar al pasar</span></label>
+            <label class="check toggle-button" title="Caminando, desliza la mano por la pared o la baranda mientras siga al lado (touchSlide); si no, toca y suelta" data-i18n-title="walk.slide.title"><input type="checkbox" id="toggle-touch-slide" checked /> <span data-i18n="walk.slide">Deslizar</span></label>
+          </div>
+          <p class="hint" data-i18n="walk.hint">Clic en el suelo: ir hasta ahí · Shift + clic: trotar hasta ahí</p>
+        </details>
+
+        <details class="section" open>
+          <summary data-i18n="character">Personaje</summary>
+          <label class="field"><span data-i18n="character.style">Estilo</span>
+            <select id="walk-style">
+              <option value="default" data-i18n="style.default">Normal</option>
+              <option value="tired" data-i18n="style.tired">Cansado</option>
+              <option value="sneaky" data-i18n="style.sneaky">Sigiloso</option>
+              <option value="athletic" data-i18n="style.athletic">Atlético</option>
+              <option value="heavy" data-i18n="style.heavy">Pesado</option>
+            </select>
+          </label>
+          <div class="slider-row">
+            <span data-i18n="character.size">Tamaño</span>
+            <input type="range" id="walk-size" min="0.5" max="1.6" step="0.05" value="1" />
+            <span class="value" id="walk-size-value">×1.00</span>
+          </div>
+          <label class="check" title="speedScale 'auto': velocidades y ritmo según el tamaño, como entre un niño y un adulto. 'off': los de la configuración." data-i18n-title="character.speedScale.title"><input type="checkbox" id="toggle-speed-scale" checked /> <span data-i18n-html="character.speedScale">Velocidades según el tamaño <code>speedScale</code></span></label>
+        </details>
+      </div>
+
+      <!-- Escena: desplazamiento libre o en el sitio (shiftOrigin cada frame). Solo en el modo Caminar. -->
+      <details class="section walk-only" open hidden>
+        <summary data-i18n="scene">Escena</summary>
+        <div id="stationary-card" class="card" hidden>
+          <div class="card-head">
+            <span class="card-title"><span class="led" id="stationary-led"></span><span data-i18n="travel.title">Desplazamiento</span></span>
+            <div class="segmented small" id="stationary-seg">
+              <button type="button" data-stationary="off" class="on" data-i18n="travel.free">Libre</button>
+              <button type="button" data-stationary="on" data-i18n="travel.inPlace">En el sitio</button>
+            </div>
+          </div>
+          <!-- El código lee este checkbox; los botones de arriba lo cambian. -->
+          <input type="checkbox" id="toggle-stationary" hidden />
+          <p class="hint" id="stationary-hint" data-i18n="travel.hint">Libre: el personaje recorre el escenario.</p>
+          <div class="readout" id="stationary-readout" hidden>
+            <span data-i18n="travel.distance">Recorrido en el sitio</span><span class="value" id="stationary-odometer">0.0 m</span>
+          </div>
+          <details class="help">
+            <summary data-i18n="travel.how">¿Cómo funciona?</summary>
+            <p data-i18n-html="travel.how1">
+              <b>En el sitio</b> camina igual pero no avanza: cada frame la demo llama a
+              <code>human.shiftOrigin(offset)</code> con lo que avanzó el personaje, y el suelo (la grilla) se
+              desplaza debajo, como una cinta de correr. Sirve para ajustar parámetros mirando el efecto sin
+              que se aleje. El anillo ámbar marca el punto de anclaje.
+            </p>
+            <p data-i18n-html="travel.how2">
+              <code>shiftOrigin</code> desplaza al personaje y todo su estado sin cambiar su movimiento. En tu
+              proyecto también sirve como origen flotante en mundos grandes:
+            </p>
+            <pre><code>human.update(dt);
+const p = human.position;
+human.shiftOrigin(new Vector3(anchor.x - p.x, 0, anchor.z - p.z));</code></pre>
+          </details>
+        </div>
+      </details>
+
+      <!-- Vista (todos los modos) -->
+      <details class="section">
+        <summary data-i18n="view">Vista</summary>
+        <label class="check"><input type="checkbox" id="toggle-skeleton" checked /> <span data-i18n="view.skeleton">Esqueleto</span></label>
+        <label class="check"><input type="checkbox" id="toggle-mesh" checked /> <span data-i18n="view.mesh">Malla</span></label>
+        <label class="check"><input type="checkbox" id="toggle-rig" checked /> <span data-i18n="view.rig">Marcadores del rig</span></label>
+        <label class="check walk-only"><input type="checkbox" id="toggle-walk-debug" checked /> <span data-i18n="view.walkDebug">Debug de la marcha (home, aterrizaje, trayectoria, COM, apoyo)</span></label>
+      </details>
+
+      <!-- Modelo (todos los modos) -->
+      <details class="section" id="model-section">
+        <summary data-i18n="model">Modelo</summary>
+        <div id="status"></div>
+        <details class="help">
+          <summary data-i18n="model.bones">Huesos del modelo</summary>
+          <pre id="bones"></pre>
+        </details>
+      </details>
+    </aside>
+
+    <!-- Panel derecho: ajustes (modo Caminar) -->
+    <div id="settings" class="panel" hidden></div>
+
+    <!-- Barra inferior: telemetría de la marcha -->
+    <footer id="hud" hidden>
+      <div id="hud-readouts" class="hud-readouts"></div>
+      <div id="gait-diagram-slot"></div>
+    </footer>
+
+    <!-- Indicador sobre la vista 3D -->
+    <div id="viewport-badge" hidden data-i18n="badge">⌖ En el sitio · cinta activa</div>
+
+  </body>
+</html>

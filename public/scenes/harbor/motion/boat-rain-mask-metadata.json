@@ -1,0 +1,17 @@
+{
+  "dimensions": [
+    1344,
+    756
+  ],
+  "landingPixels": 2568,
+  "roofPixels": 729,
+  "deckPixels": 1756,
+  "railPixels": 83,
+  "semantics": {
+    "R": "solid identity",
+    "G": "landing response",
+    "B": "wetness eligibility",
+    "A": "original boat alpha"
+  },
+  "source": "reviewed original photographic regions with estimated-normal veto; no generated assets"
+}

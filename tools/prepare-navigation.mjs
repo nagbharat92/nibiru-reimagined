@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {init,exportNavMesh,getNavMeshPositionsAndIndices,NavMeshQuery} from '@recast-navigation/core';
+import {generateSoloNavMesh} from '@recast-navigation/generators';
+const root=path.resolve(process.argv[2]||'public/scenes/harbor/spatial');
+const option=(name,fallback)=>{const i=process.argv.indexOf(name);return i<0?fallback:Number(process.argv[i+1]);};const maxSlope=option('--max-slope',30),maxClimb=option('--max-climb',.03),actorHeight=option('--actor-height',.35);if(![maxSlope,maxClimb,actorHeight].every(Number.isFinite))throw Error('Traversal limits must be numerical.');
+const radius=Number(process.argv[3]||.05),prefix=radius<.05?'navigation-small':'navigation';
+const data=JSON.parse(fs.readFileSync(path.join(root,'geometry.json')));
+await init();
+const begin=performance.now(),positions=data.vertices.flat(),indices=data.triangles.flatMap(t=>{const a=data.vertices[t[0]],b=data.vertices[t[1]],c=data.vertices[t[2]];return ((b[2]-a[2])*(c[0]-a[0])-(b[0]-a[0])*(c[2]-a[2]))>=0?t:[t[0],t[2],t[1]];});
+const config={cs:.0125,ch:.005,walkableSlopeAngle:maxSlope,walkableHeight:Math.ceil(actorHeight/.005),walkableClimb:Math.floor(maxClimb/.005),walkableRadius:Math.ceil(radius/.0125),maxEdgeLen:48,maxSimplificationError:.7,minRegionArea:4,mergeRegionArea:8,maxVertsPerPoly:6,detailSampleDist:6,detailSampleMaxError:1};
+const result=generateSoloNavMesh(positions,indices,config);
+if(!result.success)throw Error(result.error);
+const bytes=exportNavMesh(result.navMesh),[v,t]=getNavMeshPositionsAndIndices(result.navMesh);
+const query=new NavMeshQuery(result.navMesh),samples=[];for(let i=0;i<v.length;i+=Math.max(3,Math.floor(v.length/240/3)*3))samples.push({x:v[i],y:v[i+1],z:v[i+2]});const components=[];for(const p of samples){let group;for(const c of components){const route=query.computePath(c.seed,p,{halfExtents:{x:.06,y:.12,z:.06},maxPathPolys:2048,maxStraightPathPoints:2048});if(route.success&&route.path?.length&&Math.hypot(route.path.at(-1).x-p.x,route.path.at(-1).y-p.y,route.path.at(-1).z-p.z)<.06){group=c;break;}}if(group)group.points.push(p);else components.push({seed:p,points:[p]});}components.sort((a,b)=>b.points.length-a.points.length);const largest=components[0];const start=largest.points.reduce((a,b)=>a.z<b.z?a:b);const startPosition=[start.x,start.y,start.z];
+fs.writeFileSync(path.join(root,prefix+'.bin'),bytes);
+fs.writeFileSync(path.join(root,prefix+'.json'),JSON.stringify({positions:v,indices:t,config,startPosition,components:components.map(c=>({sampleCount:c.points.length,seed:c.seed})),actorRadius:radius,actorHeight,maxClimb,maxSlope,durationMs:performance.now()-begin,bytes:bytes.length,peakRSSBytes:process.resourceUsage().maxRSS*1024},null,2));
+// The browser consumes an unchanged pinned MIT module, renamed only for the existing server's JS MIME mapping.
+fs.copyFileSync('node_modules/@recast-navigation/core/dist/index.mjs','src/vendor/recast-core.js');
+console.log(JSON.stringify({vertices:v.length/3,triangles:t.length/3,bytes:bytes.length,durationMs:performance.now()-begin}));
+result.navMesh.destroy();

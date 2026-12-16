@@ -1,0 +1,114 @@
+{
+  "source": "harbor_water_mask.jpg",
+  "sourceSHA256": "732e0b55397d5cf43595495b4eeb7e6c7cbe76fe8b913f3cb990433a9c3a7bd8",
+  "width": 1344,
+  "height": 756,
+  "sourceWhitePixels": 34084,
+  "safeCoveragePixels": 31403,
+  "activePixels": 27851,
+  "removedComponents": [
+    {
+      "pixels": 1,
+      "box": [
+        955,
+        490,
+        956,
+        491
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 3,
+      "box": [
+        960,
+        491,
+        963,
+        492
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 2,
+      "box": [
+        969,
+        492,
+        971,
+        493
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 15,
+      "box": [
+        975,
+        492,
+        989,
+        494
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 61,
+      "box": [
+        989,
+        494,
+        1015,
+        498
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 12,
+      "box": [
+        1015,
+        497,
+        1027,
+        498
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 59,
+      "box": [
+        1028,
+        497,
+        1065,
+        500
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 52,
+      "box": [
+        1095,
+        498,
+        1115,
+        501
+      ],
+      "reason": "quay-cap false positive"
+    },
+    {
+      "pixels": 2,
+      "box": [
+        978,
+        608,
+        979,
+        610
+      ],
+      "reason": "isolated subpixel-size speck"
+    }
+  ],
+  "boundaryGuardSourcePixels": 1,
+  "fadeDistanceSourcePixels": [
+    1.5,
+    6
+  ],
+  "distanceEncodingSourcePixels": 16,
+  "channels": {
+    "R": "corrected safe binary water coverage",
+    "G": "inward-only smooth animation weight",
+    "B": "distance to nearest excluded pixel / 16, rounded down",
+    "A": "opaque"
+  },
+  "imageChanges": "No source image, depth or supplied JPEG modified"
+}

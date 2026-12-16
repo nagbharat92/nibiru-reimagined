@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {rigidDefaults,authoredPose,rigidAffine,invertAffine,affinePoint,clippedSafety,RigidPhotographicObject} from './src/rigid-motion.js';
+import {attributePath,modifiedAttributes,attributesText} from './src/attributes.js';
+for(const t of [0,.001,1,10,100,10000]){const p=authoredPose(t,rigidDefaults);assert(Math.abs(p.x)<=2);assert(Math.abs(p.y)<=2);assert(Math.abs(p.angle)<=rigidDefaults.boatRockingAmplitude);assert.deepEqual(p,authoredPose(t,rigidDefaults));}
+for(const [amp,speed,channel]of [['boatRockingAmplitude','boatRockingSpeed','angle'],['boatBobbingAmplitude','boatBobbingSpeed','y'],['boatDriftAmplitude','boatDriftSpeed','x']]){assert(authoredPose(3,{...rigidDefaults,[amp]:0})[channel]===0);assert.equal(authoredPose(3,{...rigidDefaults,[speed]:0})[channel],0);}
+const pivot=[1200,720],pose={x:2,y:-3,angle:5},m=rigidAffine(pose,pivot),inv=invertAffine(m);for(const p of [[0,0],[1030,190],[1344,756],pivot]){const restored=affinePoint(inv,affinePoint(m,p));assert(Math.hypot(restored[0]-p[0],restored[1]-p[1])<1e-9);}
+const a=[1025,192],b=[1344,756],A=affinePoint(m,a),B=affinePoint(m,b);assert(Math.abs(Math.hypot(A[0]-B[0],A[1]-B[1])-Math.hypot(a[0]-b[0],a[1]-b[1]))<1e-9);
+const thirty=new RigidPhotographicObject(),sixty=new RigidPhotographicObject();for(let i=0;i<300;i++)thirty.advance(1/30,rigidDefaults);for(let i=0;i<600;i++)sixty.advance(1/60,rigidDefaults);assert(Math.abs(thirty.time-sixty.time)<1e-10);for(const key of ['x','y','angle'])assert(Math.abs(thirty.pose[key]-sixty.pose[key])<.025);
+const previous={...sixty.pose};sixty.advance(1/60,{...rigidDefaults,boatDriftAmplitude:80});assert(Math.abs(sixty.pose.x-previous.x)<6,'parameter changes are smoothed');
+for(let i=0;i<500;i++){const p=authoredPose(i/5,rigidDefaults),safe=clippedSafety(rigidAffine(p,[1344*.91,756*.96]),1.03,[1025,192,1344,756]);assert(safe.safe,'default crop covers calm clipped edges');}assert(!clippedSafety(rigidAffine({x:-50,y:-30,angle:5},pivot),1.03,[1025,192,1344,756]).safe);
+assert.equal(attributePath('boatPivotX'),'Environmental Motion / Pivot');assert.equal(attributePath('cameraZoom'),'Environmental Motion / Camera');const copy=attributesText('Harbor',modifiedAttributes({...rigidDefaults,boatRockingAmplitude:2},rigidDefaults,{}));assert(copy.includes('boatRockingAmplitude'));
+console.log('PASS independent zero channels, deterministic bounded natural motion, rigid affine/inverse, frame independence, smoothed parameters, safe default zoom and authored attributes');
+
+const inactive=new RigidPhotographicObject();inactive.enabled=false;inactive.advance(1/60,rigidDefaults);assert.equal(inactive.time,0);
+let required=1;const margins={right:Infinity,bottom:Infinity};for(const x of[-2,2])for(const y of[-2,2])for(const angle of[-.3,.3]){const matrix=rigidAffine({x,y,angle},[1344*.91,756*.96]);const safe=clippedSafety(matrix,1.03,[1020,190,1344,756]);margins.right=Math.min(margins.right,safe.rightMargin);margins.bottom=Math.min(margins.bottom,safe.bottomMargin);assert(safe.safe);let zoom=1;while(!clippedSafety(matrix,zoom,[1020,190,1344,756]).safe)zoom+=.0001;required=Math.max(required,zoom);}assert(required<1.009);console.log('PASS conservative full independent calm-motion envelope: minimum zoom',required.toFixed(4),'margins at 1.03×',margins);
+
+for(const x of[-2,2])for(const y of[-2,2])for(const angle of[-1,1])assert(clippedSafety(rigidAffine({x,y,angle},[1344*.91,756*.96]),1.03,[1025,190,1344,756]).safe,'calibrated 1-degree motion remains safely cropped');

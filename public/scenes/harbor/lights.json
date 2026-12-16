@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "street-foreground",
+    "name": "Foreground harbor street lamp",
+    "category": "street",
+    "x": 0.495,
+    "y": 0.16444444444444445,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.495,
+        "y": 0.16444444444444445,
+        "width": 0.15,
+        "height": 0.26666666666666666,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.0,
+        "depthFar": 0.3,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.5191666666666667,
+        "y": 0.6548148148148148,
+        "width": 0.4083333333333333,
+        "height": 0.37037037037037035,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.01,
+        "depthFar": 0.77,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.49833333333333335,
+        "y": 0.8977777777777778,
+        "width": 0.325,
+        "height": 0.1925925925925926,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.01,
+        "depthFar": 0.48,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "polygon",
+        "x": 0.5491666666666667,
+        "y": 0.5333333333333333,
+        "width": 0.025,
+        "height": 0.6222222222222222,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [
+          [
+            0.5416666666666666,
+            0.2222222222222222
+          ],
+          [
+            0.5566666666666666,
+            0.2222222222222222
+          ],
+          [
+            0.5616666666666666,
+            0.8444444444444444
+          ],
+          [
+            0.5366666666666666,
+            0.8444444444444444
+          ]
+        ],
+        "depthEnabled": true,
+        "depthNear": 0.0,
+        "depthFar": 1.0,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": false
+  },
+  {
+    "id": "warehouse-exterior",
+    "name": "Warehouse shutter fixture",
+    "category": "exterior",
+    "x": 0.31916666666666665,
+    "y": 0.397037037037037,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.31916666666666665,
+        "y": 0.397037037037037,
+        "width": 0.15,
+        "height": 0.3111111111111111,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.28,
+        "depthFar": 0.69,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.3016666666666667,
+        "y": 0.6503703703703704,
+        "width": 0.225,
+        "height": 0.17037037037037037,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.16,
+        "depthFar": 0.73,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": false
+  },
+  {
+    "id": "warehouse-interior",
+    "name": "Warehouse roller-shutter interior",
+    "category": "warehouse",
+    "x": 0.29583333333333334,
+    "y": 0.554074074074074,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.29583333333333334,
+        "y": 0.554074074074074,
+        "width": 0.14583333333333334,
+        "height": 0.19703703703703704,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.3,
+        "depthFar": 0.69,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "polygon",
+        "x": 0.29583333333333334,
+        "y": 0.6414814814814814,
+        "width": 0.2,
+        "height": 0.13333333333333333,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [
+          [
+            0.21,
+            0.61
+          ],
+          [
+            0.4,
+            0.61
+          ],
+          [
+            0.45,
+            0.72
+          ],
+          [
+            0.19,
+            0.72
+          ]
+        ],
+        "depthEnabled": true,
+        "depthNear": 0.3,
+        "depthFar": 0.69,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": false
+  },
+  {
+    "id": "warehouse-upper",
+    "name": "Broken upper warehouse glazing",
+    "category": "warehouse",
+    "x": 0.31166666666666665,
+    "y": 0.24444444444444444,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.31166666666666665,
+        "y": 0.24444444444444444,
+        "width": 0.13083333333333333,
+        "height": 0.11555555555555555,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.3,
+        "depthFar": 0.66,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "warehouse-side",
+    "name": "Warehouse side glazing circuit",
+    "category": "warehouse",
+    "x": 0.425,
+    "y": 0.49037037037037035,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.425,
+        "y": 0.49037037037037035,
+        "width": 0.06666666666666667,
+        "height": 0.08592592592592592,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.57,
+        "depthFar": 0.8,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "street-east",
+    "name": "Eastern street lamp",
+    "category": "street",
+    "x": 0.7925,
+    "y": 0.3851851851851852,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.7925,
+        "y": 0.3851851851851852,
+        "width": 0.1225,
+        "height": 0.2548148148148148,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.39,
+        "depthFar": 0.7,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.8016666666666666,
+        "y": 0.5837037037037037,
+        "width": 0.20833333333333334,
+        "height": 0.2814814814814815,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.24,
+        "depthFar": 0.86,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.7108333333333333,
+        "y": 0.84,
+        "width": 0.21666666666666667,
+        "height": 0.16296296296296298,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.01,
+        "depthFar": 0.53,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": false
+  },
+  {
+    "id": "courtyard-lamp",
+    "name": "Courtyard lantern",
+    "category": "street",
+    "x": 0.5258333333333334,
+    "y": 0.4651851851851852,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5258333333333334,
+        "y": 0.4651851851851852,
+        "width": 0.0525,
+        "height": 0.13037037037037036,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.51,
+        "depthFar": 0.81,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.51,
+        "y": 0.6044444444444445,
+        "width": 0.1,
+        "height": 0.14814814814814814,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.38,
+        "depthFar": 0.83,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": false
+  },
+  {
+    "id": "quay-lantern",
+    "name": "Stone building quay lantern",
+    "category": "exterior",
+    "x": 0.775,
+    "y": 0.482962962962963,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.775,
+        "y": 0.482962962962963,
+        "width": 0.056666666666666664,
+        "height": 0.1348148148148148,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.57,
+        "depthFar": 0.85,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.7716666666666666,
+        "y": 0.5881481481481482,
+        "width": 0.15,
+        "height": 0.16444444444444445,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.35,
+        "depthFar": 0.86,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": false
+  },
+  {
+    "id": "east-lantern",
+    "name": "Eastern quay wall lantern",
+    "category": "exterior",
+    "x": 0.9283333333333333,
+    "y": 0.4740740740740741,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.9283333333333333,
+        "y": 0.4740740740740741,
+        "width": 0.06,
+        "height": 0.13777777777777778,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.04,
+        "depthFar": 0.79,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.9108333333333334,
+        "y": 0.5911111111111111,
+        "width": 0.14166666666666666,
+        "height": 0.15555555555555556,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.02,
+        "depthFar": 0.8,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": false
+  },
+  {
+    "id": "stone-west-upper-outer",
+    "name": "Stone building \u00b7 west upper outer",
+    "category": "residential",
+    "x": 0.5725,
+    "y": 0.277037037037037,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5725,
+        "y": 0.277037037037037,
+        "width": 0.028333333333333332,
+        "height": 0.09555555555555556,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-upper-inner",
+    "name": "Stone building \u00b7 west upper inner",
+    "category": "residential",
+    "x": 0.5958333333333333,
+    "y": 0.27111111111111114,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5958333333333333,
+        "y": 0.27111111111111114,
+        "width": 0.028333333333333332,
+        "height": 0.09555555555555556,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-center-upper",
+    "name": "Stone building \u00b7 center upper",
+    "category": "residential",
+    "x": 0.6283333333333333,
+    "y": 0.26222222222222225,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6283333333333333,
+        "y": 0.26222222222222225,
+        "width": 0.03166666666666667,
+        "height": 0.1,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-gable-upper-left",
+    "name": "Stone building \u00b7 gable upper left",
+    "category": "residential",
+    "x": 0.6641666666666667,
+    "y": 0.25925925925925924,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6641666666666667,
+        "y": 0.25925925925925924,
+        "width": 0.03166666666666667,
+        "height": 0.1,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-gable-upper-right",
+    "name": "Stone building \u00b7 gable upper right",
+    "category": "residential",
+    "x": 0.6816666666666666,
+    "y": 0.2562962962962963,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6816666666666666,
+        "y": 0.2562962962962963,
+        "width": 0.028333333333333332,
+        "height": 0.09777777777777778,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-attic",
+    "name": "Stone building \u00b7 attic",
+    "category": "residential",
+    "x": 0.72,
+    "y": 0.19703703703703704,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.72,
+        "y": 0.19703703703703704,
+        "width": 0.028333333333333332,
+        "height": 0.06,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-east-upper",
+    "name": "Stone building \u00b7 east upper",
+    "category": "residential",
+    "x": 0.7566666666666667,
+    "y": 0.2814814814814815,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.7566666666666667,
+        "y": 0.2814814814814815,
+        "width": 0.023333333333333334,
+        "height": 0.09777777777777778,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-middle-outer",
+    "name": "Stone building \u00b7 west middle outer",
+    "category": "residential",
+    "x": 0.5733333333333334,
+    "y": 0.35555555555555557,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5733333333333334,
+        "y": 0.35555555555555557,
+        "width": 0.028333333333333332,
+        "height": 0.09333333333333334,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-middle-center",
+    "name": "Stone building \u00b7 west middle center",
+    "category": "residential",
+    "x": 0.5875,
+    "y": 0.35555555555555557,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5875,
+        "y": 0.35555555555555557,
+        "width": 0.02666666666666667,
+        "height": 0.09333333333333334,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-middle-side",
+    "name": "Stone building \u00b7 west middle side",
+    "category": "residential",
+    "x": 0.6033333333333334,
+    "y": 0.3540740740740741,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6033333333333334,
+        "y": 0.3540740740740741,
+        "width": 0.023333333333333334,
+        "height": 0.08888888888888889,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-center-middle",
+    "name": "Stone building \u00b7 center middle",
+    "category": "residential",
+    "x": 0.6291666666666667,
+    "y": 0.3540740740740741,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6291666666666667,
+        "y": 0.3540740740740741,
+        "width": 0.03333333333333333,
+        "height": 0.09555555555555556,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-gable-middle",
+    "name": "Stone building \u00b7 gable middle",
+    "category": "residential",
+    "x": 0.6716666666666666,
+    "y": 0.3437037037037037,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6716666666666666,
+        "y": 0.3437037037037037,
+        "width": 0.03333333333333333,
+        "height": 0.1,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-gable-middle-side",
+    "name": "Stone building \u00b7 gable middle side",
+    "category": "residential",
+    "x": 0.6908333333333333,
+    "y": 0.3466666666666667,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6908333333333333,
+        "y": 0.3466666666666667,
+        "width": 0.023333333333333334,
+        "height": 0.09333333333333334,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-lower-outer",
+    "name": "Stone building \u00b7 west lower outer",
+    "category": "residential",
+    "x": 0.5733333333333334,
+    "y": 0.44296296296296295,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5733333333333334,
+        "y": 0.44296296296296295,
+        "width": 0.028333333333333332,
+        "height": 0.09333333333333334,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-lower-center",
+    "name": "Stone building \u00b7 west lower center",
+    "category": "residential",
+    "x": 0.5883333333333334,
+    "y": 0.44,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5883333333333334,
+        "y": 0.44,
+        "width": 0.02666666666666667,
+        "height": 0.09333333333333334,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-lower-side",
+    "name": "Stone building \u00b7 west lower side",
+    "category": "residential",
+    "x": 0.6033333333333334,
+    "y": 0.43851851851851853,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6033333333333334,
+        "y": 0.43851851851851853,
+        "width": 0.023333333333333334,
+        "height": 0.08888888888888889,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-center-lower",
+    "name": "Stone building \u00b7 center lower",
+    "category": "residential",
+    "x": 0.63,
+    "y": 0.43851851851851853,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.63,
+        "y": 0.43851851851851853,
+        "width": 0.03333333333333333,
+        "height": 0.09333333333333334,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-ground-transom-left",
+    "name": "Stone building \u00b7 west ground transom left",
+    "category": "residential",
+    "x": 0.5733333333333334,
+    "y": 0.5037037037037037,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5733333333333334,
+        "y": 0.5037037037037037,
+        "width": 0.025,
+        "height": 0.044444444444444446,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-ground-transom-right",
+    "name": "Stone building \u00b7 west ground transom right",
+    "category": "residential",
+    "x": 0.5883333333333334,
+    "y": 0.5051851851851852,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5883333333333334,
+        "y": 0.5051851851851852,
+        "width": 0.025,
+        "height": 0.044444444444444446,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-ground-left",
+    "name": "Stone building \u00b7 west ground left",
+    "category": "residential",
+    "x": 0.5733333333333334,
+    "y": 0.5451851851851852,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5733333333333334,
+        "y": 0.5451851851851852,
+        "width": 0.025,
+        "height": 0.08666666666666667,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-west-ground-right",
+    "name": "Stone building \u00b7 west ground right",
+    "category": "residential",
+    "x": 0.5883333333333334,
+    "y": 0.5451851851851852,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5883333333333334,
+        "y": 0.5451851851851852,
+        "width": 0.025,
+        "height": 0.08666666666666667,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.65,
+        "depthFar": 0.84,
+        "depthSoftness": 0.025
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-entrance",
+    "name": "Stone building illuminated entrance",
+    "category": "entrances",
+    "x": 0.6216666666666667,
+    "y": 0.5125925925925926,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6216666666666667,
+        "y": 0.5125925925925926,
+        "width": 0.056666666666666664,
+        "height": 0.13925925925925925,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.45,
+        "depthFar": 0.85,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.6216666666666667,
+        "y": 0.5955555555555555,
+        "width": 0.095,
+        "height": 0.08592592592592592,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.45,
+        "depthFar": 0.85,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "stone-glazed-door",
+    "name": "Green glazed doorway interior",
+    "category": "entrances",
+    "x": 0.6691666666666667,
+    "y": 0.5496296296296296,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.6691666666666667,
+        "y": 0.5496296296296296,
+        "width": 0.0475,
+        "height": 0.11259259259259259,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.45,
+        "depthFar": 0.85,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-roof-west",
+    "name": "West gabled house upper window",
+    "category": "distant",
+    "x": 0.42083333333333334,
+    "y": 0.37925925925925924,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.42083333333333334,
+        "y": 0.37925925925925924,
+        "width": 0.0375,
+        "height": 0.06296296296296296,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-roof-center",
+    "name": "Center gabled house upper window",
+    "category": "distant",
+    "x": 0.4775,
+    "y": 0.3748148148148148,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.4775,
+        "y": 0.3748148148148148,
+        "width": 0.036000000000000004,
+        "height": 0.07051851851851852,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-roof-center-lower",
+    "name": "Center gabled house lower window",
+    "category": "distant",
+    "x": 0.4766666666666667,
+    "y": 0.4237037037037037,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.4766666666666667,
+        "y": 0.4237037037037037,
+        "width": 0.034499999999999996,
+        "height": 0.05792592592592593,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-courtyard-left",
+    "name": "Courtyard cottage left window",
+    "category": "distant",
+    "x": 0.485,
+    "y": 0.5511111111111111,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.485,
+        "y": 0.5511111111111111,
+        "width": 0.0225,
+        "height": 0.06296296296296296,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-courtyard-center",
+    "name": "Courtyard cottage center window",
+    "category": "distant",
+    "x": 0.5,
+    "y": 0.5525925925925926,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.5,
+        "y": 0.5525925925925926,
+        "width": 0.0225,
+        "height": 0.06296296296296296,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-courtyard-right",
+    "name": "Courtyard cottage right window",
+    "category": "distant",
+    "x": 0.515,
+    "y": 0.5437037037037037,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.515,
+        "y": 0.5437037037037037,
+        "width": 0.0225,
+        "height": 0.06296296296296296,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-east-upper",
+    "name": "Eastern building upper window",
+    "category": "distant",
+    "x": 0.9758333333333333,
+    "y": 0.4414814814814815,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.9758333333333333,
+        "y": 0.4414814814814815,
+        "width": 0.0375,
+        "height": 0.08814814814814814,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-east-lower-left",
+    "name": "Eastern building lower left window",
+    "category": "distant",
+    "x": 0.9566666666666667,
+    "y": 0.5362962962962963,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.9566666666666667,
+        "y": 0.5362962962962963,
+        "width": 0.03,
+        "height": 0.09066666666666666,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "distant-east-lower-right",
+    "name": "Eastern building lower right window",
+    "category": "distant",
+    "x": 0.9775,
+    "y": 0.5362962962962963,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.9775,
+        "y": 0.5362962962962963,
+        "width": 0.033,
+        "height": 0.08814814814814814,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.6,
+        "depthFar": 0.89,
+        "depthSoftness": 0.03
+      }
+    ],
+    "occupancy": true
+  },
+  {
+    "id": "boat-cabin",
+    "name": "Fishing boat illuminated cabin",
+    "category": "boat",
+    "x": 0.9458333333333333,
+    "y": 0.6503703703703704,
+    "regions": [
+      {
+        "shape": "ellipse",
+        "x": 0.9458333333333333,
+        "y": 0.6503703703703704,
+        "width": 0.1,
+        "height": 0.08444444444444445,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.02,
+        "depthFar": 0.49,
+        "depthSoftness": 0.035
+      },
+      {
+        "shape": "ellipse",
+        "x": 0.9291666666666667,
+        "y": 0.725925925925926,
+        "width": 0.1475,
+        "height": 0.18518518518518517,
+        "rotation": 0,
+        "feather": 0.55,
+        "falloff": 1.2,
+        "points": [],
+        "depthEnabled": true,
+        "depthNear": 0.02,
+        "depthFar": 0.49,
+        "depthSoftness": 0.035
+      }
+    ],
+    "occupancy": false
+  }
+]

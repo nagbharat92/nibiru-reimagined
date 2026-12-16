@@ -1,0 +1,15 @@
+{
+  "available": true,
+  "missing": [],
+  "alignment": {
+    "dimensions": [
+      1344,
+      756
+    ],
+    "structuralOffsetPixels": [
+      0,
+      0
+    ],
+    "method": "Fixed-region gradient correlation, integer offsets -4 to +4; no resampling"
+  }
+}

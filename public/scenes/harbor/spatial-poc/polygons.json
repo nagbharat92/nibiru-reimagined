@@ -1,0 +1,1133 @@
+{
+  "version": 1,
+  "scene": "harbor",
+  "experimental": true,
+  "coordinates": {
+    "width": 1200,
+    "height": 675,
+    "origin": "top-left",
+    "x": "right",
+    "y": "down",
+    "convention": "continuous image-edge coordinates; native master 1344x756 is exactly 1.12 times these coordinates; UV = [x/1200,y/675]"
+  },
+  "review": "Forge visual review of existing master photograph. Experimental topology, awaiting Bharat review, not surveyed ground truth. Continuous ground is represented behind poles, crates and rails. No material, puddle, seam or photographic-occlusion holes.",
+  "planes": [
+    {
+      "id": "connected-ground",
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "height": 0.005219,
+      "assumption": "One provisional coplanar level for road, warehouse pavement, foreground stone and dock. Visible pavement/dock junction has no established step. Existing near-ground fitted height retained. Distant grade is uncertain, not flattened from independently established levels. Stairs, quay faces and separate far landing excluded."
+    }
+  ],
+  "support": [
+    {
+      "id": "harbor-continuous-ground",
+      "plane": "connected-ground",
+      "outer": [
+        [
+          0,
+          466
+        ],
+        [
+          136,
+          466
+        ],
+        [
+          145,
+          454
+        ],
+        [
+          145,
+          438
+        ],
+        [
+          145,
+          432
+        ],
+        [
+          334,
+          432
+        ],
+        [
+          334,
+          438
+        ],
+        [
+          448,
+          438
+        ],
+        [
+          448,
+          400
+        ],
+        [
+          486,
+          400
+        ],
+        [
+          486,
+          388
+        ],
+        [
+          531,
+          388
+        ],
+        [
+          531,
+          394
+        ],
+        [
+          636,
+          394
+        ],
+        [
+          706,
+          406
+        ],
+        [
+          815,
+          421
+        ],
+        [
+          863,
+          437
+        ],
+        [
+          938,
+          438
+        ],
+        [
+          947,
+          448
+        ],
+        [
+          991,
+          452
+        ],
+        [
+          979,
+          478
+        ],
+        [
+          915,
+          503
+        ],
+        [
+          821,
+          538
+        ],
+        [
+          688,
+          585
+        ],
+        [
+          401,
+          559
+        ],
+        [
+          398,
+          540
+        ],
+        [
+          373,
+          529
+        ],
+        [
+          174,
+          550
+        ],
+        [
+          0,
+          526
+        ]
+      ],
+      "obstacles": [
+        "warehouse-pallets",
+        "white-crate",
+        "warehouse-boxes",
+        "left-lamp",
+        "central-lamp",
+        "rope-spool",
+        "dock-bollard",
+        "small-road-lamp",
+        "far-crates",
+        "foreground-cargo",
+        "rail-end-post"
+      ]
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "distant-road",
+      "polygon": [
+        [
+          486,
+          400
+        ],
+        [
+          486,
+          388
+        ],
+        [
+          531,
+          388
+        ],
+        [
+          531,
+          394
+        ],
+        [
+          636,
+          394
+        ],
+        [
+          706,
+          406
+        ],
+        [
+          706,
+          444
+        ],
+        [
+          530,
+          453
+        ],
+        [
+          486,
+          439
+        ]
+      ],
+      "note": "Complete visible corridor, continuing beneath central-pole occlusion; stops at cottage/building wall, no invented extension."
+    },
+    {
+      "id": "warehouse-pavement",
+      "polygon": [
+        [
+          145,
+          432
+        ],
+        [
+          334,
+          432
+        ],
+        [
+          334,
+          438
+        ],
+        [
+          448,
+          438
+        ],
+        [
+          448,
+          400
+        ],
+        [
+          486,
+          400
+        ],
+        [
+          530,
+          453
+        ],
+        [
+          706,
+          444
+        ],
+        [
+          706,
+          477
+        ],
+        [
+          398,
+          540
+        ],
+        [
+          145,
+          510
+        ]
+      ]
+    },
+    {
+      "id": "foreground-stone",
+      "polygon": [
+        [
+          0,
+          438
+        ],
+        [
+          145,
+          438
+        ],
+        [
+          145,
+          432
+        ],
+        [
+          334,
+          432
+        ],
+        [
+          334,
+          438
+        ],
+        [
+          448,
+          438
+        ],
+        [
+          398,
+          540
+        ],
+        [
+          373,
+          529
+        ],
+        [
+          174,
+          550
+        ],
+        [
+          0,
+          526
+        ]
+      ],
+      "note": "Continuous pavement behind railing silhouettes. Quay vertical face and underside excluded."
+    },
+    {
+      "id": "wooden-dock",
+      "polygon": [
+        [
+          398,
+          540
+        ],
+        [
+          706,
+          477
+        ],
+        [
+          863,
+          437
+        ],
+        [
+          938,
+          438
+        ],
+        [
+          947,
+          448
+        ],
+        [
+          991,
+          452
+        ],
+        [
+          979,
+          478
+        ],
+        [
+          915,
+          503
+        ],
+        [
+          821,
+          538
+        ],
+        [
+          688,
+          585
+        ],
+        [
+          401,
+          559
+        ]
+      ],
+      "note": "Continuous timber deck. Plank seams are not holes; water and boat remain outside."
+    }
+  ],
+  "connections": [
+    {
+      "from": "distant-road",
+      "to": "warehouse-pavement",
+      "type": "shared-ground"
+    },
+    {
+      "from": "warehouse-pavement",
+      "to": "foreground-stone",
+      "type": "shared-ground"
+    },
+    {
+      "from": "warehouse-pavement",
+      "to": "wooden-dock",
+      "type": "shared-ground",
+      "note": "Visible flush junction. No off-mesh teleport link."
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "warehouse-pallets",
+      "footprint": [
+        [
+          451,
+          440
+        ],
+        [
+          498,
+          435
+        ],
+        [
+          521,
+          445
+        ],
+        [
+          515,
+          454
+        ],
+        [
+          461,
+          455
+        ]
+      ],
+      "note": "Stack footprint, not entire tall silhouette."
+    },
+    {
+      "id": "white-crate",
+      "footprint": [
+        [
+          241,
+          455
+        ],
+        [
+          329,
+          450
+        ],
+        [
+          331,
+          466
+        ],
+        [
+          240,
+          468
+        ]
+      ]
+    },
+    {
+      "id": "warehouse-boxes",
+      "footprint": [
+        [
+          408,
+          438
+        ],
+        [
+          448,
+          438
+        ],
+        [
+          448,
+          450
+        ],
+        [
+          409,
+          450
+        ]
+      ],
+      "note": "Tight separate footprint; avoids overlapping rings with adjacent pallet stack. Narrow photographed gap is conservatively closed by actor-radius erosion."
+    },
+    {
+      "id": "left-lamp",
+      "footprint": [
+        [
+          173,
+          554
+        ],
+        [
+          213,
+          554
+        ],
+        [
+          224,
+          566
+        ],
+        [
+          201,
+          570
+        ],
+        [
+          171,
+          566
+        ]
+      ],
+      "excludedFromSupportHoles": true,
+      "note": "Base is outside accessible pavement boundary. Upper pole occludes ground independently."
+    },
+    {
+      "id": "central-lamp",
+      "footprint": [
+        [
+          640,
+          559
+        ],
+        [
+          676,
+          555
+        ],
+        [
+          692,
+          565
+        ],
+        [
+          674,
+          573
+        ],
+        [
+          640,
+          569
+        ]
+      ]
+    },
+    {
+      "id": "rope-spool",
+      "footprint": [
+        [
+          778,
+          509
+        ],
+        [
+          827,
+          504
+        ],
+        [
+          851,
+          517
+        ],
+        [
+          813,
+          527
+        ],
+        [
+          779,
+          521
+        ]
+      ]
+    },
+    {
+      "id": "dock-bollard",
+      "footprint": [
+        [
+          891,
+          477
+        ],
+        [
+          916,
+          474
+        ],
+        [
+          923,
+          485
+        ],
+        [
+          891,
+          490
+        ]
+      ]
+    },
+    {
+      "id": "small-road-lamp",
+      "footprint": [
+        [
+          627,
+          407
+        ],
+        [
+          641,
+          407
+        ],
+        [
+          642,
+          416
+        ],
+        [
+          627,
+          416
+        ]
+      ]
+    },
+    {
+      "id": "far-crates",
+      "footprint": [
+        [
+          724,
+          422
+        ],
+        [
+          808,
+          422
+        ],
+        [
+          808,
+          437
+        ],
+        [
+          724,
+          436
+        ]
+      ]
+    },
+    {
+      "id": "foreground-cargo",
+      "footprint": [
+        [
+          0,
+          438
+        ],
+        [
+          131,
+          436
+        ],
+        [
+          145,
+          448
+        ],
+        [
+          136,
+          466
+        ],
+        [
+          0,
+          466
+        ]
+      ],
+      "excludedFromSupportHoles": true,
+      "note": "Touches support perimeter; subtracted through explicit outer-ring notch, not invalid touching hole."
+    },
+    {
+      "id": "rail-end-post",
+      "footprint": [
+        [
+          359,
+          519
+        ],
+        [
+          371,
+          519
+        ],
+        [
+          373,
+          526
+        ],
+        [
+          366,
+          528
+        ],
+        [
+          359,
+          526
+        ]
+      ],
+      "note": "Foreground railing terminal post base. Other railing bases lie on inaccessible quay boundary."
+    }
+  ],
+  "occluders": [
+    {
+      "id": "central-lamp",
+      "model": "constant-optical-z",
+      "anchor": [
+        666,
+        566
+      ],
+      "rings": [
+        [
+          [
+            646,
+            99
+          ],
+          [
+            677,
+            97
+          ],
+          [
+            677,
+            489
+          ],
+          [
+            688,
+            493
+          ],
+          [
+            690,
+            563
+          ],
+          [
+            680,
+            571
+          ],
+          [
+            640,
+            568
+          ],
+          [
+            640,
+            497
+          ],
+          [
+            650,
+            489
+          ],
+          [
+            651,
+            125
+          ]
+        ],
+        [
+          [
+            555,
+            100
+          ],
+          [
+            558,
+            87
+          ],
+          [
+            577,
+            76
+          ],
+          [
+            600,
+            78
+          ],
+          [
+            616,
+            87
+          ],
+          [
+            630,
+            103
+          ],
+          [
+            631,
+            117
+          ],
+          [
+            615,
+            123
+          ],
+          [
+            579,
+            121
+          ],
+          [
+            555,
+            115
+          ]
+        ]
+      ],
+      "note": "Hand-reviewed shaft, timber base and lamp head silhouettes. Curved arm/cable remain original depth: thin-structure limitation."
+    },
+    {
+      "id": "white-crate",
+      "model": "constant-optical-z",
+      "anchor": [
+        287,
+        460
+      ],
+      "rings": [
+        [
+          [
+            239,
+            423
+          ],
+          [
+            329,
+            417
+          ],
+          [
+            332,
+            463
+          ],
+          [
+            240,
+            469
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "warehouse-pallets",
+      "model": "constant-optical-z",
+      "anchor": [
+        487,
+        448
+      ],
+      "rings": [
+        [
+          [
+            449,
+            384
+          ],
+          [
+            483,
+            382
+          ],
+          [
+            486,
+            362
+          ],
+          [
+            512,
+            366
+          ],
+          [
+            513,
+            400
+          ],
+          [
+            532,
+            406
+          ],
+          [
+            531,
+            434
+          ],
+          [
+            520,
+            447
+          ],
+          [
+            462,
+            456
+          ],
+          [
+            450,
+            449
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "rope-spool",
+      "model": "constant-optical-z",
+      "anchor": [
+        813,
+        517
+      ],
+      "rings": [
+        [
+          [
+            791,
+            457
+          ],
+          [
+            817,
+            453
+          ],
+          [
+            832,
+            460
+          ],
+          [
+            832,
+            502
+          ],
+          [
+            849,
+            515
+          ],
+          [
+            826,
+            521
+          ],
+          [
+            797,
+            519
+          ],
+          [
+            779,
+            513
+          ],
+          [
+            795,
+            501
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "left-lamp",
+      "model": "constant-optical-z",
+      "anchor": [
+        196,
+        565
+      ],
+      "rings": [
+        [
+          [
+            192,
+            0
+          ],
+          [
+            214,
+            0
+          ],
+          [
+            216,
+            445
+          ],
+          [
+            225,
+            485
+          ],
+          [
+            225,
+            551
+          ],
+          [
+            214,
+            566
+          ],
+          [
+            177,
+            566
+          ],
+          [
+            171,
+            557
+          ],
+          [
+            172,
+            492
+          ],
+          [
+            183,
+            449
+          ],
+          [
+            183,
+            20
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "foreground-rail",
+      "model": "anchor-line-optical-z",
+      "anchorLine": [
+        [
+          0,
+          514
+        ],
+        [
+          174,
+          535
+        ],
+        [
+          368,
+          526
+        ]
+      ],
+      "rings": [
+        [
+          [
+            0,
+            450
+          ],
+          [
+            173,
+            467
+          ],
+          [
+            360,
+            443
+          ],
+          [
+            366,
+            450
+          ],
+          [
+            174,
+            475
+          ],
+          [
+            0,
+            458
+          ]
+        ],
+        [
+          [
+            0,
+            490
+          ],
+          [
+            173,
+            505
+          ],
+          [
+            366,
+            481
+          ],
+          [
+            367,
+            488
+          ],
+          [
+            174,
+            512
+          ],
+          [
+            0,
+            497
+          ]
+        ],
+        [
+          [
+            64,
+            452
+          ],
+          [
+            81,
+            451
+          ],
+          [
+            85,
+            517
+          ],
+          [
+            71,
+            525
+          ],
+          [
+            65,
+            518
+          ]
+        ],
+        [
+          [
+            355,
+            445
+          ],
+          [
+            369,
+            443
+          ],
+          [
+            378,
+            454
+          ],
+          [
+            378,
+            523
+          ],
+          [
+            366,
+            531
+          ],
+          [
+            357,
+            527
+          ]
+        ]
+      ],
+      "bars": {
+        "from": 0,
+        "to": 347,
+        "step": 14,
+        "width": 3
+      },
+      "note": "Top and lower rails, posts, regular thin-bar approximations. Depth varies along ground anchor line, not a binary foreground mask. Rope crossings and exact subpixel ironwork unverified."
+    },
+    {
+      "id": "foreground-cargo",
+      "model": "constant-optical-z",
+      "anchor": [
+        74,
+        461
+      ],
+      "rings": [
+        [
+          [
+            0,
+            432
+          ],
+          [
+            82,
+            430
+          ],
+          [
+            133,
+            437
+          ],
+          [
+            145,
+            442
+          ],
+          [
+            144,
+            460
+          ],
+          [
+            133,
+            466
+          ],
+          [
+            0,
+            466
+          ]
+        ]
+      ],
+      "note": "Foreground white cargo silhouette, separate from warehouse white crate. Coarse approximation."
+    }
+  ],
+  "destinations": {
+    "foreground": [
+      110,
+      479
+    ],
+    "warehouse": [
+      391,
+      481
+    ],
+    "road-near": [
+      573,
+      432
+    ],
+    "road-far": [
+      582,
+      400
+    ],
+    "dock-near": [
+      558,
+      549
+    ],
+    "dock-far": [
+      939,
+      461
+    ],
+    "pole-front": [
+      667,
+      578
+    ],
+    "pole-behind": [
+      700,
+      535
+    ]
+  },
+  "excluded": [
+    "water",
+    "boat",
+    "warehouse interior",
+    "quay vertical face",
+    "under-deck",
+    "left stairs",
+    "far steps/landing",
+    "building interiors"
+  ],
+  "authoring": {
+    "method": "direct experimental rings over photograph",
+    "humanApproval": "pending",
+    "newGeneratedAssets": 0,
+    "obstacleBuffer": "Recast radius .05, not pre-inflated image-space holes"
+  }
+}

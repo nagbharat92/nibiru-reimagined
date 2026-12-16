@@ -1,0 +1,25 @@
+/* Atmospheric influence overlay: amber, not photographic blue. */
+#atmospheric-overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;overflow:hidden;touch-action:none;display:none}
+.presentation #atmospheric-overlay{display:none!important}
+#atmospheric-overlay .atmospheric-influence ellipse,
+#atmospheric-overlay .atmospheric-influence polygon,
+#atmospheric-overlay .atmospheric-influence rect{fill:#ffb24f0f;stroke:#ffb24f8d;stroke-width:1.2;stroke-dasharray:5 4;pointer-events:all;cursor:move;vector-effect:non-scaling-stroke}
+#atmospheric-overlay .atmospheric-influence.active ellipse,
+#atmospheric-overlay .atmospheric-influence.active polygon,
+#atmospheric-overlay .atmospheric-influence.active rect{stroke:#ffd59a}
+#atmospheric-overlay .atmospheric-influence circle{fill:#24262a;stroke:#ffd59a;stroke-width:1.1;pointer-events:all;cursor:crosshair;vector-effect:non-scaling-stroke}
+#atmospheric-overlay .atmospheric-influence text{font:12px system-ui;fill:#ffe3b5;stroke:#1a1510;stroke-width:3;paint-order:stroke;pointer-events:none}
+
+/* Temperature controls keep the same field rhythm but add a soft warm/cool cue. */
+#inspector .temperature{padding:9px 0 10px;border-radius:8px;border-left:2px solid transparent}
+#inspector .temperature>span{display:flex;align-items:baseline;justify-content:space-between;gap:10px;line-height:1.35}
+#inspector .temperature output{flex:none;color:var(--muted);font-variant-numeric:tabular-nums}
+#inspector .temperature .temperature-value{display:flex;gap:7px;align-items:center;justify-content:flex-end;margin-top:4px;color:var(--muted);font-size:11px}
+#inspector .temperature .temperature-value input{width:88px;padding:4px 6px;background:var(--control);color:inherit;border:1px solid var(--divider);border-radius:4px;font:inherit;font-variant-numeric:tabular-nums}
+#inspector .temperature.temperature-warm{background:linear-gradient(90deg,rgba(232,152,90,.12),rgba(232,152,90,0) 76%)}
+#inspector .temperature.temperature-cool{background:linear-gradient(90deg,rgba(126,176,246,.12),rgba(126,176,246,0) 76%)}
+#inspector .temperature.temperature-neutral{background:linear-gradient(90deg,rgba(180,188,198,.08),rgba(180,188,198,0) 76%)}
+#inspector .temperature .temperature-value input:focus-visible{outline:2px solid #c4d2e3;outline-offset:2px}
+
+#inspector .temperature input[type=range]::-webkit-slider-runnable-track{background:linear-gradient(90deg,#a87851,#96978c 39%,#6794b8);border-radius:3px;height:3px}
+#inspector .temperature input[type=range]::-moz-range-track{background:linear-gradient(90deg,#a87851,#96978c 39%,#6794b8);border-radius:3px;height:3px}

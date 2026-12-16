@@ -1,0 +1,26 @@
+{
+  "dimensions": [
+    1344,
+    756
+  ],
+  "sources": [
+    {
+      "name": "harbor_puddle_mask.jpg",
+      "sha256": "5dc18b0c4dbb7f9475ea90ecb5bc84f3343ee70f6a456b45f46e4e1453af7c9f"
+    },
+    {
+      "name": "harbor_rain_exposure.jpg",
+      "sha256": "48fc18f02d4958427d138c3ba59d32eea4d177625aa1cbfe41db02ac3631f3c7"
+    }
+  ],
+  "puddlePixels": 1739,
+  "correctedOpenWaterPixels": 19958,
+  "channels": {
+    "R": "inward-only puddle identity",
+    "G": "puddle fade",
+    "B": "puddle boundary distance /16",
+    "A": "conservative reviewed pavement/deck wetness support"
+  },
+  "exposure": "R direct rainfall; black sheltered, gray proportional. G top-connected black sky, for airborne rain only",
+  "correction": "Open-water wedge right of dock and distant water behind boat, intersected with approved water mask; underside unchanged"
+}

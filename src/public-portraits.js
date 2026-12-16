@@ -1,0 +1,6 @@
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
+import {normalizeCharacter,disposeModel} from './characters/rocketbox.js';
+// One short-lived renderer produces portraits from existing GLBs, then releases it.
+export async function createPortraits(catalog){const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true});renderer.setSize(160,160);renderer.setClearColor(0,0);const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(30,1,.01,20),images=new Map();scene.add(new THREE.HemisphereLight(0xffffff,0x646b65,2.4));const key=new THREE.DirectionalLight(0xffffff,2);key.position.set(2,3,4);scene.add(key);try{for(const c of catalog){const model=(await loader.loadAsync(c.url)).scene;try{normalizeCharacter(model,1.78);scene.add(model);model.updateMatrixWorld(true);const box=new THREE.Box3().setFromObject(model),center=box.getCenter(new THREE.Vector3()),target=new THREE.Vector3(center.x,box.max.y-.19,center.z);camera.position.copy(target).add(new THREE.Vector3(0,.02,1.04));camera.lookAt(target);renderer.render(scene,camera);images.set(c.id,renderer.domElement.toDataURL());}finally{disposeModel(model);}}return images;}finally{renderer.dispose();renderer.forceContextLoss();}}

@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "experimental": true,
+  "image": {
+    "width": 1344,
+    "height": 756,
+    "coordinates": "native top-left continuous image-edge pixels; runtime UV is x/1344,y/756"
+  },
+  "camera": {
+    "fov": 36.42066893767777,
+    "horizon": 0.5594266255696614,
+    "roll": 0.1514017751032711,
+    "height": 1,
+    "aspect": 1.7777777777777777,
+    "pitch": -0.03908080876144099,
+    "scale": 1,
+    "intrinsics": {
+      "fx": 1148.9950127623333,
+      "fy": 1148.9950127623333,
+      "cx": 672,
+      "cy": 378
+    },
+    "estimation": "GeoCalib automatic pinhole/gravity estimate, low confidence; no metric truth.",
+    "uncertainty": {
+      "focal_px": 224.06976318359375,
+      "gravity_rad": 0.026658855378627777,
+      "pitch_rad": 0.02640744112432003,
+      "roll_rad": 0.012736521661281586,
+      "vfov_rad": 0.1637396514415741
+    },
+    "confidence": {
+      "combined_mean": 0.0037730326876044273,
+      "latitude_mean": 0.00698276748880744,
+      "latitude_min": 5.566606339291527e-14,
+      "up_mean": 0.044640492647886276,
+      "up_min": 0
+    },
+    "provenance": {
+      "license": "Apache-2.0",
+      "name": "cvg/GeoCalib",
+      "revision": "1dedb29f94fc11b896c5f572005978aeebccd67f",
+      "tag": null
+    }
+  },
+  "baseDepth": "base-depth.f32.bin",
+  "composition": "Object proxies override background only within their own masks; nearest enabled overlapping proxy wins. Disabled instances fall back to clean base or another enabled object.",
+  "objects": [
+    {
+      "id": "left-lamp",
+      "name": "Left wooden lamp & rigging",
+      "role": "lamp",
+      "color": "#ef7770",
+      "enabled": true,
+      "mask": "masks/left-lamp.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.16333333333333333,
+          0.837037037037037
+        ]
+      },
+      "pixelCount": 36030,
+      "note": "Base is outside validated navigation boundary; do not invent front-side ground. Attached upper rigging shares a coarse optical depth for this demo.",
+      "correction": ""
+    },
+    {
+      "id": "central-lamp",
+      "name": "Central lamp & timber base",
+      "role": "lamp",
+      "color": "#80cf8c",
+      "enabled": true,
+      "mask": "masks/central-lamp.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.5549999999999999,
+          0.8385185185185184
+        ]
+      },
+      "pixelCount": 20530,
+      "note": "",
+      "correction": "Magenta timber base belongs to central lamp, not a separate mooring fixture."
+    },
+    {
+      "id": "warehouse-pallets",
+      "name": "Warehouse pallet stack",
+      "role": "pallet",
+      "color": "#80a9e5",
+      "enabled": true,
+      "mask": "masks/warehouse-pallets.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.4058333333333334,
+          0.6637037037037037
+        ]
+      },
+      "pixelCount": 5381,
+      "note": "",
+      "correction": ""
+    },
+    {
+      "id": "left-tall-pallets",
+      "name": "Tall pallets beside left lamp",
+      "role": "pallet",
+      "color": "#7f9ec9",
+      "enabled": true,
+      "mask": "masks/left-tall-pallets.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.18973214285714285,
+          0.6931216931216931
+        ]
+      },
+      "pixelCount": 5585,
+      "note": "",
+      "correction": "Yellow tall slatted stack is pallets, not crate class."
+    },
+    {
+      "id": "left-low-pallets",
+      "name": "Low pallets beside left lamp",
+      "role": "pallet",
+      "color": "#91b1de",
+      "enabled": true,
+      "mask": "masks/left-low-pallets.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.13541666666666666,
+          0.6917989417989417
+        ]
+      },
+      "pixelCount": 3512,
+      "note": "",
+      "correction": "Yellow low slatted stack is pallets."
+    },
+    {
+      "id": "warehouse-white-crate",
+      "name": "Warehouse white crate",
+      "role": "crate",
+      "color": "#e6c778",
+      "enabled": true,
+      "mask": "masks/warehouse-white-crate.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.23916666666666667,
+          0.6814814814814816
+        ]
+      },
+      "pixelCount": 4746,
+      "note": "",
+      "correction": ""
+    },
+    {
+      "id": "warehouse-interior-containers",
+      "name": "Warehouse interior containers",
+      "role": "crate",
+      "color": "#d8b66c",
+      "enabled": true,
+      "mask": "masks/warehouse-interior-containers.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.3005952380952381,
+          0.6587301587301587
+        ]
+      },
+      "pixelCount": 5185,
+      "note": "Coarse background fixtures only; warehouse interior is not navigable.",
+      "correction": ""
+    },
+    {
+      "id": "warehouse-boxes",
+      "name": "Small warehouse boxes",
+      "role": "crate",
+      "color": "#e3ba65",
+      "enabled": true,
+      "mask": "masks/warehouse-boxes.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.36086309523809523,
+          0.6640211640211641
+        ]
+      },
+      "pixelCount": 1468,
+      "note": "",
+      "correction": ""
+    },
+    {
+      "id": "foreground-cargo",
+      "name": "Foreground cargo behind railing",
+      "role": "crate",
+      "color": "#ecd487",
+      "enabled": true,
+      "mask": "masks/foreground-cargo.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.06166666666666666,
+          0.682962962962963
+        ]
+      },
+      "pixelCount": 2717,
+      "note": "",
+      "correction": "Remove foreground railing contamination; truncate proposal to reviewed cargo envelope rather than accepting yellow bars below it."
+    },
+    {
+      "id": "far-crates",
+      "name": "Far pavement containers",
+      "role": "crate",
+      "color": "#d6cc86",
+      "enabled": true,
+      "mask": "masks/far-crates.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.6383928571428571,
+          0.6441798941798942
+        ]
+      },
+      "pixelCount": 3285,
+      "note": "",
+      "correction": ""
+    },
+    {
+      "id": "rope-spool",
+      "name": "Rope spool & hanging coils",
+      "role": "rope",
+      "color": "#6ad1d6",
+      "enabled": true,
+      "mask": "masks/rope-spool.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.6775,
+          0.7659259259259259
+        ]
+      },
+      "pixelCount": 6055,
+      "note": "",
+      "correction": "Cyan rope plus magenta cap/body is one static spool instance. Hanging coils retain their genuine black openings."
+    },
+    {
+      "id": "dock-bollard",
+      "name": "Dock bollard",
+      "role": "fixture",
+      "color": "#cb92dc",
+      "enabled": true,
+      "mask": "masks/dock-bollard.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.7566964285714286,
+          0.7261904761904762
+        ]
+      },
+      "pixelCount": 1661,
+      "note": "",
+      "correction": "Small cyan base fragment belongs to magenta dock bollard."
+    },
+    {
+      "id": "far-mooring-post",
+      "name": "Far fixed mooring post",
+      "role": "fixture",
+      "color": "#ba85cf",
+      "enabled": true,
+      "mask": "masks/far-mooring-post.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.8058035714285714,
+          0.6957671957671958
+        ]
+      },
+      "pixelCount": 926,
+      "note": "Reviewed timber fixed to far dock; thin adjacent boat rigging is excluded. Footprint/navigation avoidance is not newly modeled.",
+      "correction": ""
+    },
+    {
+      "id": "under-deck-post",
+      "name": "Fixed under-deck timber",
+      "role": "fixture",
+      "color": "#cc9fdf",
+      "enabled": true,
+      "mask": "masks/under-deck-post.png",
+      "depthProxy": {
+        "kind": "ground-anchor",
+        "anchorRole": "deck attachment, not water foot",
+        "planeHeight": 0.005219,
+        "anchorUV": [
+          0.6800595238095238,
+          0.8121693121693122
+        ]
+      },
+      "pixelCount": 3495,
+      "note": "Vertical support beneath deck; front-side actor navigation is water/inaccessible and is not fabricated.",
+      "correction": ""
+    },
+    {
+      "id": "foreground-railing",
+      "name": "Validated foreground railing",
+      "role": "railing",
+      "color": "#e8b8c8",
+      "enabled": true,
+      "mask": "masks/foreground-railing.png",
+      "depthProxy": {
+        "kind": "anchor-line",
+        "planeHeight": 0.005219,
+        "anchorsUV": [
+          [
+            0.0,
+            0.7614814814814814
+          ],
+          [
+            0.145,
+            0.7925925925925926
+          ],
+          [
+            0.3066666666666667,
+            0.7792592592592593
+          ]
+        ]
+      },
+      "pixelCount": 17274,
+      "note": "06A.2 raster mask retained independently, unchanged. Minor silhouette differences accepted for current demonstration.",
+      "correction": ""
+    }
+  ],
+  "sources": {
+    "segmentation": "experiments/spatial-poc/static-occlusion/harbor_occlusion_static_objects.jpg",
+    "segmentationDimensions": [
+      2720,
+      1530
+    ],
+    "normalizationScale": 0.49411764705882355,
+    "validatedRailing": "../railing-mask.png"
+  },
+  "excludedProposals": [
+    {
+      "id": "boat-rigging",
+      "pixels": 2299,
+      "reason": "Boat-mounted spar/rigging, not a static dock fixture. Moving-boat occlusion remains out of scope."
+    },
+    {
+      "id": "uncertain-boat-adjacent-post",
+      "pixels": 2095,
+      "reason": "Lower boat-adjacent timber/attachment cannot be confidently separated in this proposal. Excluded pending review; no new asset generated."
+    }
+  ],
+  "minorSilhouetteErrors": "Accepted for demonstration per 06A.3; no pixel-perfect refinement."
+}

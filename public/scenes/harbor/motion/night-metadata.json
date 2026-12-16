@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "state": "off",
+      "dimensions": [
+        1344,
+        756
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "colorCorrection": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "sourceSHA256": "2be27fcd17efcb58b4563fec46617646a2e4a760c1bdde2733b5e8e0f5c5366c",
+      "plateSHA256": "9d09ea68cbd08cb98a365a1591ef90bf4fa76f0da28e153895c172746292a2d0",
+      "outsideAffectedMaximumRGBChange": 0,
+      "opaqueInteriorMaximumRGBChange": 0
+    },
+    {
+      "state": "on",
+      "dimensions": [
+        1344,
+        756
+      ],
+      "translation": [
+        0,
+        0
+      ],
+      "colorCorrection": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sourceSHA256": "66edbe6e6a28206749dae58e867325437f0555a2e593196cc4a65481f5cf2443",
+      "plateSHA256": "5f092cd8f6fcf2e621a9f0d9a74bac0e58dae95b6f654b9dbf229ac17937c2e5",
+      "outsideAffectedMaximumRGBChange": 0,
+      "opaqueInteriorMaximumRGBChange": 0
+    }
+  ],
+  "alpha": "existing registered daytime boat alpha, no night shift required by silhouette inspection",
+  "affectedPixels": 117095,
+  "preparation": "local clean-plate repair; original opaque boat pixels; fractional-alpha unmatting; positive linear-light contribution with signed validity"
+}

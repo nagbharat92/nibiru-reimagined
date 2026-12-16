@@ -1,0 +1,27 @@
+{
+  "dimensions": [
+    1344,
+    756
+  ],
+  "source": "harbor_solid_surface_mask.jpg",
+  "sha256": "59a38620e8c3bb8c5306f07026ad50a37ca28194ca534bb5f61c12acdd2dd154",
+  "rawPixels": 113520,
+  "correctedSolidPixels": 69461,
+  "eligiblePixels": 69385,
+  "foregroundExposureCorrectedPixels": 13384,
+  "channels": {
+    "R": "safe solid walking-surface identity",
+    "G": "exposure-weighted inward eligible spatter/wetness",
+    "B": "distance to excluded geometry /16",
+    "A": "opaque"
+  },
+  "corrections": [
+    "subtract original water/puddle identities, dilated one native pixel",
+    "remove reviewed under-deck openings and diagonal supports",
+    "exclude reviewed vertical foreground stone cap face",
+    "remove isolated specks",
+    "one-pixel inward object guard",
+    "correct foreground pavement exposure only inside solid identity"
+  ],
+  "sourceAssets": "unchanged"
+}

@@ -1,0 +1,63 @@
+{
+  "experimental": true,
+  "source": "experiments/spatial-poc/polygons.json",
+  "geometry": "geometry.json",
+  "navClearance": {
+    "radius": 0.05,
+    "height": 0.35,
+    "climb": 0.03,
+    "slope": 30
+  },
+  "manualReview": "Forge only; awaiting Bharat approval",
+  "stats": {
+    "baselineSupport": 35503,
+    "pocSupport": 139822,
+    "spatial/navigation": 26066,
+    "spatial/navigation-small": 29888,
+    "spatial-poc/navigation": 133789,
+    "spatial-poc/navigation-small": 136494,
+    "pocSupportNotCoveredByDefaultNav": 6484,
+    "pocNavOutsideSupport": 451
+  },
+  "supportPlanes": [
+    {
+      "id": "connected-ground",
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "height": 0.005219,
+      "assumption": "One provisional coplanar level for road, warehouse pavement, foreground stone and dock. Visible pavement/dock junction has no established step. Existing near-ground fitted height retained. Distant grade is uncertain, not flattened from independently established levels. Stairs, quay faces and separate far landing excluded."
+    }
+  ],
+  "sourceDependencies": [
+    "master.jpg",
+    "depth.jpg",
+    "spatial/geometry.json camera + depthFit"
+  ],
+  "sourceHashes": {
+    "public/scenes/harbor/master.jpg": "93bbf9e179b4524080e5616311dd7c5e2ecc145080964e3169dc618b00783d42",
+    "public/scenes/harbor/depth.jpg": "8f15c0b2cc199b701315298d927240fcddf07e2ec07ade1fc4236db42bb931a5",
+    "public/scenes/harbor/spatial/geometry.json": "9a6f9fb2a567076fbddbe22eeeb1402d18ad29de8e2fb3075abc77b89277d260",
+    "experiments/spatial-poc/polygons.json": "31ea33ea6727281668534f86a46f139a6e5cf800b3a93a74e622901a830ed904"
+  },
+  "environmentalMasksUsed": false,
+  "railingMaskValidation": {
+    "version": "06A.2",
+    "source": "experiments/spatial-poc/railing-mask/harbor_occlusion_foreground_railing.jpg",
+    "sha256": "7ef22d0c73d1bd6b9f88a26e4805ee5544f5e1e4b931bddd371493a81d47586a",
+    "mask": "railing-mask.png",
+    "threshold": 127,
+    "status": "provisional POC replacement; not production-ready",
+    "proxy": "Existing anchor-line optical Z, restricted to raster silhouette",
+    "rollbackDepth": "experiments/spatial-poc/railing-mask/depth-06A1.f32.bin"
+  },
+  "staticOcclusion": {
+    "version": "06A.3",
+    "registry": "static-occlusion/occluders.json",
+    "instances": 15,
+    "movingBoat": "unchanged/protected; uncertain proposal pixels excluded",
+    "sourceHash": "19172639f39234e6c0aea4f5f506dff3efc7d40caea48a8657877524a4d88113"
+  }
+}

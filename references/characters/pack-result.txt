@@ -1,0 +1,10 @@
+
+> three-procedural-locomotion@0.11.1 prepare
+> npm run build
+
+
+> three-procedural-locomotion@0.11.1 build
+> node scripts/build-lib.mjs
+
+Librería compilada en dist/
+three-procedural-locomotion-0.11.1.tgz

@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import {EnvironmentalLife,lifeDefaults,curl,ParticlePool,rng} from './src/environmental-life.js';
+import {attributePath,modifiedAttributes,attributesText} from './src/attributes.js';
+const settings={...lifeDefaults,dustDensity:1,rainEnabled:false,environmentState:'Night','light.lamp.insectAttraction':true,'light.lamp.insectPopulation':1};
+const source={id:'lamp',category:'street',position:[.55,.3],intensity:1,depth:.2,air:{depth:.2}};
+const renderer={settings,master:{naturalWidth:1344,naturalHeight:756},lighting:{scene:{defaults:{}},effectiveSources:[source]}};
+const life=new EnvironmentalLife(renderer);
+for(let i=0;i<600;i++)life.update(1/60);
+assert(life.stats.insects>10);assert.equal(life.stats.dust,220);
+for(const pool of [life.insects,life.dust])for(const p of pool.items.filter(p=>p.active))assert([...p.position,...p.velocity,...p.acceleration].every(Number.isFinite));
+const insects=life.insects.items.filter(p=>p.active);assert(new Set(insects.map(p=>p.state)).size>1);assert(new Set(insects.map(p=>p.nextState)).size===insects.length);
+const previous=insects.map(p=>[...p.position]);for(let i=0;i<60;i++)life.update(1/60);assert(insects.every((p,i)=>p.position.some((v,j)=>Math.abs(v-previous[i][j])>1e-5)));
+const dry=life.stats;settings.rainEnabled=true;settings.rainIntensity=5;for(let i=0;i<1800;i++)life.update(1/60);assert(life.stats.insects<dry.insects/2);assert(life.stats.dust<dry.dust/2);
+settings.rainEnabled=false;for(let i=0;i<1800;i++)life.update(1/60);assert(life.stats.insects>=dry.insects-1);assert.equal(life.stats.dust,dry.dust);
+source.intensity=0;for(let i=0;i<2400;i++)life.update(1/60);assert.equal(life.stats.insects,0);
+const A=new Float64Array(2),B=new Float64Array(2),C=new Float64Array(2);curl(.321,.43,.5,A);curl(.32101,.43,.5,B);curl(.321,.43001,.5,C);assert(Math.hypot(A[0]-B[0],A[1]-B[1])<.001);assert(Math.abs((B[0]-A[0])/1e-5+(C[1]-A[1])/1e-5)<.03);
+const r1=rng(77),r2=rng(77);for(let i=0;i<100;i++)assert.equal(r1(),r2());const pool=new ParticlePool(2,0);assert.equal(pool.items.length,2);const item=pool.items[0];pool.reset();assert.equal(pool.items[0],item);
+assert.equal(attributePath('dustSize'),'Environmental Life / Dust');assert.equal(attributePath('light.lamp.insectPopulation'),'Lighting / Selected Light / Insect Attraction');const text=attributesText('Harbor',modifiedAttributes({...lifeDefaults,dustSize:3,insectsSize:2},lifeDefaults,{}));assert(text.includes('dustSize'));assert(text.includes('insectsSize'));console.log('Environmental life: pool reuse, independent steering, finite state, rain suppression/recovery, light-off dispersal, seeded RNG, curl continuity/divergence and attributes pass');
+// Range refinement regressions: growth retains slot identity, meaningful zeros,
+// and 10x populations traverse the simulation rather than UI-only clamps.
+const {lifeLimits}=await import('./src/environmental-life.js');
+const {particleRanges,particleToSlider,sliderToParticle}=await import('./src/particle-controls.js');
+source.intensity=1;Object.assign(settings,{...lifeDefaults,rainEnabled:false,environmentState:'Night',insectsPopulation:3000,dustDensity:80});
+life.rainActivity=1;for(const a of life.attractors)a.activity=1;
+for(let i=0;i<60;i++)life.step(1/60);
+assert.equal(life.stats.dust,17600);assert(life.stats.insects>2500);assert(life.stats.insects<=lifeLimits.insects);
+const first=life.insects.items[0];life.insects.ensure(4096);assert.equal(life.insects.items[0],first);
+Object.assign(settings,{insectsFlightSpeed:0,dustDriftSpeed:0,dustSettlingSpeed:0});
+const still=life.insects.items[0].position.slice();for(let i=0;i<60;i++)life.step(1/60);assert.deepEqual(life.insects.items[0].position,still);
+for(const [key,[min,max]]of Object.entries(particleRanges))for(const value of [min,max/2,max])assert(Math.abs(sliderToParticle(particleToSlider(value,min,max),min,max)-value)<1e-8,key);
+console.log('PASS expanded effective populations, stable growable slots, stationary positions and nonlinear physical ranges');

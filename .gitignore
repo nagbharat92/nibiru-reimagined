@@ -1,0 +1,44 @@
+# Dependencies, virtual environments and caches
+node_modules/
+.venv*/
+__pycache__/
+*.py[cod]
+.cache/
+.npm/
+.DS_Store
+# Generated builds and verification output
+dist/
+.dist-*/
+evidence/
+.backups/
+*.log
+*.tmp
+*.temp
+playwright-report/
+test-results/
+coverage/
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.npmrc
+.openclaw/
+.vscode/
+.idea/
+*.pem
+*.key
+*.p12
+*.pfx
+# Historical reports and abandoned reconstruction output
+/*_REPORT.md
+/SPATIAL_AUDIT.md
+experiments/
+public/scenes/harbor/layered/
+# Editable/reference assets not loaded by the experience
+public/characters/textures/
+public/cursors/source/
+# Research checkouts stay local; retain license texts and pinned runtime tarball
+references/geocalib/
+references/playbanana3/
+references/rain/
+references/characters/three-procedural-locomotion/

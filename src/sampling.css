@@ -1,0 +1,8 @@
+.sampling{margin:18px 0}.sampling>span{display:block;margin-bottom:8px}.sampling>div{display:flex;padding:3px;gap:3px;background:#1c1e22;border:1px solid var(--divider);border-radius:8px}.sampling button{flex:1;min-height:30px;background:transparent;border-color:transparent}.sampling button[aria-pressed=true]{background:var(--control);color:var(--focus);border-color:var(--divider)}
+.sampling>div[aria-label="Rendering Method"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.sampling>div[aria-label="Rendering Method"] button{min-width:0;min-height:38px;font-size:12px;line-height:1.3;padding:4px 5px}
+#atmosphere input[type=color]{width:48px;height:30px;padding:3px;background:var(--control);border:1px solid var(--divider);border-radius:6px;cursor:pointer}#atmosphere input:disabled{opacity:.4;cursor:default}
+#water .slider{margin:12px 0}#water .slider>span{margin-bottom:4px}#water input:disabled{opacity:.4;cursor:default}
+
+#rain .slider{margin:12px 0}#rain .slider>span{margin-bottom:4px}#rain input:disabled{opacity:.4;cursor:default}#rain select{max-width:150px;min-height:30px;padding:0 6px}
+
+#rain details{border-top:1px solid var(--divider);margin-top:8px;padding-top:8px}#rain summary{cursor:pointer;color:var(--muted);font-size:12px;padding:3px 0}#rain summary:focus-visible{outline:2px solid var(--focus);outline-offset:3px}#rain .field{margin:10px 0}#rain select{min-width:0;max-width:170px}

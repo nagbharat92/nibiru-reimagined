@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1344" height="756" viewBox="0 0 1200 675"><image href="../master.jpg" width="1200" height="675"/><polygon points="486,400 486,388 531,388 531,394 636,394 706,406 706,444 530,453 486,439" fill="#44cfac" fill-opacity=".2" stroke="#44cfac" stroke-width="1.5"/><text x="491" y="395" fill="white" font-size="11">distant-road</text>
+<polygon points="145,432 334,432 334,438 448,438 448,400 486,400 530,453 706,444 706,477 398,540 145,510" fill="#8aaceb" fill-opacity=".2" stroke="#8aaceb" stroke-width="1.5"/><text x="150" y="427" fill="white" font-size="11">warehouse-pavement</text>
+<polygon points="0,438 145,438 145,432 334,432 334,438 448,438 398,540 373,529 174,550 0,526" fill="#e8bd68" fill-opacity=".2" stroke="#e8bd68" stroke-width="1.5"/><text x="5" y="433" fill="white" font-size="11">foreground-stone</text>
+<polygon points="398,540 706,477 863,437 938,438 947,448 991,452 979,478 915,503 821,538 688,585 401,559" fill="#bb93e6" fill-opacity=".2" stroke="#bb93e6" stroke-width="1.5"/><text x="403" y="535" fill="white" font-size="11">wooden-dock</text><polygon points="451,440 498,435 521,445 515,454 461,455" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="241,455 329,450 331,466 240,468" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="408,438 448,438 448,450 409,450" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="173,554 213,554 224,566 201,570 171,566" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="640,559 676,555 692,565 674,573 640,569" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="778,509 827,504 851,517 813,527 779,521" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="891,477 916,474 923,485 891,490" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="627,407 641,407 642,416 627,416" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="724,422 808,422 808,437 724,436" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="0,438 131,436 145,448 136,466 0,466" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/>
+<polygon points="359,519 371,519 373,526 366,528 359,526" fill="#ec6c76" fill-opacity=".6" stroke="#ec6c76"/><polygon points="0,466 136,466 145,454 145,438 145,432 334,432 334,438 448,438 448,400 486,400 486,388 531,388 531,394 636,394 706,406 815,421 863,437 938,438 947,448 991,452 979,478 915,503 821,538 688,585 401,559 398,540 373,529 174,550 0,526" fill="none" stroke="white" stroke-width="1.5"/><text x="12" y="22" fill="white" font-size="14">06A.1 experimental support polygons · footprints red · approval pending</text></svg>

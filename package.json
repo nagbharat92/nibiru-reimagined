@@ -1,0 +1,37 @@
+{
+  "name": "nibiru-spatial-lab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check server.mjs && node --check src/weather.js && node --check src/precipitation-lighting.js && node --check src/snow-particles.js && node --check src/snow-assets.js && node weather.test.mjs && node --check src/public-ui.js && node --check src/public-motion.js && node --check src/navigation-feedback.js && node --check src/public-cursor-assets.js && node --check src/public-policy.js && node --check src/support/occlusion.js && node --check src/support/ground-receiver.js && node --check src/renderer.js && node --check src/lab.js && node --check src/reconstruction.js && node --check src/reconstruction-geometry.js && node reconstruction.test.mjs && node --check src/layered.js && node layered.test.mjs && node --check src/atmosphere.js && node atmosphere.test.mjs && node --check src/water.js && node water.test.mjs && node --check src/rain.js && node --check src/rain-particles.js && node rain.test.mjs && node --check src/calibration.js && node --check src/attributes.js && node calibration.test.mjs && node --check src/lighting.js && node --check src/lighting-partition.js && node --check src/lighting-ui.js && node lighting.test.mjs && node --check src/environment-settings.js && node --check src/environment-lighting.js && node --check src/environment-ui.js && node environment.test.mjs && node --check src/environmental-life.js && node --check src/life-particles.js && node --check src/life-ui.js && node life.test.mjs && node --check src/life-depth.js && node life-depth.test.mjs && node flicker.test.mjs && node --check src/rigid-motion.js && node --check src/rigid-rendering.js && node --check src/motion-ui.js && node rigid-motion.test.mjs && node --check src/spatial.js && node --check src/spatial-ui.js && node spatial.test.mjs && node --check src/character-lab.js && node --check src/characters/system.js && node character.test.mjs && node --check src/scene-scale.js && node --check src/scene-calibration.js && node --check src/scene-calibration-ui.js && node scene-scale.test.mjs && node --check src/dynamic-compositing.js && node character-compositing.test.mjs",
+    "prepare:spatial": ".venv-rain/bin/python tools/prepare-spatial.py && node tools/prepare-navigation.mjs public/scenes/harbor/spatial .025 && node tools/prepare-navigation.mjs",
+    "verify:spatial": "node tools/verify-spatial.cjs && node tools/verify-spatial-occlusion.cjs",
+    "prepare:characters": "node tools/prepare-character-assets.mjs",
+    "verify:characters": "node character.test.mjs && node tools/verify-characters.cjs && node tools/verify-character-variants.cjs",
+    "extract:character-textures": "node tools/extract-character-textures.cjs",
+    "verify:character-integration": "node --check src/characters/appearance.js && node --check src/characters/harbor.js && node --check src/characters/moving-occlusion.js && node tools/verify-texture-overrides.cjs && node tools/verify-harbor-movement.cjs && node tools/verify-harbor-character.cjs && node tools/verify-character-lighting.cjs && node tools/verify-harbor-materials.cjs",
+    "capture:character-integration": "node tools/capture-harbor-character.cjs",
+    "verify:character-compositing": "node character-compositing.test.mjs && node tools/verify-character-compositing.cjs && node tools/verify-character-absent.cjs && node tools/capture-character-walking.cjs",
+    "verify:rendering-corrections": "node tools/verify-rendering-corrections.cjs && node tools/verify-character-absent.cjs && node tools/capture-rendering-corrections-walking.cjs",
+    "verify:calibration": "node scene-scale.test.mjs && node tools/verify-scene-calibration.cjs && node tools/capture-scene-calibration.cjs",
+    "capture:calibration": "node tools/capture-scene-calibration.cjs",
+    "verify:boat-rain-correction": "node tools/verify-boat-rain-correction.cjs",
+    "verify:boat-spatter-controls": "node tools/verify-boat-spatter-controls.cjs",
+    "build": "node tools/build-public.mjs",
+    "preview": "node tools/preview-public.mjs",
+    "verify:publication": "node tools/verify-publication.cjs"
+  },
+  "dependencies": {
+    "@recast-navigation/core": "file:references/packages/recast-navigation-core-0.44.0.tgz",
+    "@recast-navigation/generators": "file:references/packages/recast-navigation-generators-0.44.0.tgz",
+    "three": "file:references/packages/three-0.187.0.tgz",
+    "three-procedural-locomotion": "file:references/characters/three-procedural-locomotion-0.11.1.tgz",
+    "@recast-navigation/wasm": "file:references/packages/recast-navigation-wasm-0.44.0.tgz"
+  },
+  "devDependencies": {
+    "playwright": "file:references/packages/playwright-1.66.0-alpha-2026-12-04.tgz",
+    "playwright-core": "file:references/packages/playwright-core-1.66.0-alpha-2026-12-04.tgz"
+  }
+}

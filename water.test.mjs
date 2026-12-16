@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {WaterMotion,waterPerspective} from './src/water.js';
+import {scenes} from './src/scenes.js';
+const settings={...scenes[0].defaults},water=new WaterMotion();
+assert.deepEqual([settings.waterEnabled,settings.waterStrength,settings.waterSpeed,settings.waterScale,settings.waterDirection,settings.waterShowMask],[true,3,2,0.5,85,false]);
+const expectedPhase=.02*settings.waterSpeed;water.advance(.02,settings);assert.equal(water.phase,expectedPhase);water.advance(.02,{...settings,waterSpeed:0});assert.equal(water.phase,expectedPhase);water.advance(.02,{...settings,waterEnabled:false});assert.equal(water.phase,expectedPhase);water.advance(.02,{...settings,waterShowMask:true});assert.equal(water.phase,expectedPhase);water.paused=true;water.advance(.02,settings);assert.equal(water.phase,expectedPhase);
+console.log('PASS restrained defaults and continuous water clock: disabled, paused, zero-speed and mask inspection');
+water.paused=false;water.reset();assert.equal(water.phase,0);water.advance(10,settings);assert.equal(water.phase,.05*settings.waterSpeed);assert.ok(waterPerspective(.95).horizontalScale>waterPerspective(.66).horizontalScale);assert.ok(waterPerspective(.95).verticalScale>waterPerspective(.66).verticalScale);assert.ok(waterPerspective(.66).verticalScale<waterPerspective(.66).horizontalScale);
+console.log('PASS frame-gap clamp, deterministic reset and projective near/far foreshortening');
+water.influence={strength:.8,speed:1.1,directionOffset:15};const v=water.values(settings);assert.equal(v.strength,settings.waterStrength*.8);assert.equal(v.speed,settings.waterSpeed*1.1);assert.equal(v.direction,100);assert.equal(settings.waterDirection,85);
+console.log('PASS isolated future influence inputs without modifying inspector defaults or implementing other effects');
+const mask=readFileSync(new URL('./public/scenes/harbor/water-mask.png',import.meta.url));assert.equal(mask.subarray(0,8).toString('hex'),'89504e470d0a1a0a');assert.deepEqual([mask.readUInt32BE(16),mask.readUInt32BE(20)],[1344,756]);
+const metadata=JSON.parse(readFileSync(new URL('./public/scenes/harbor/water-mask-metadata.json',import.meta.url)));assert.equal(metadata.safeCoveragePixels,31403);assert.equal(metadata.activePixels,27851);assert.ok(metadata.activePixels<metadata.safeCoveragePixels&&metadata.safeCoveragePixels<metadata.sourceWhitePixels);
+const sha=path=>createHash('sha256').update(readFileSync(path)).digest('hex');const originalMask=new URL('../harbor_water_mask.jpg',import.meta.url);if(existsSync(originalMask))assert.equal(sha(originalMask),metadata.sourceSHA256);
+assert.equal(sha(new URL('./public/scenes/harbor/master.jpg',import.meta.url)),'93bbf9e179b4524080e5616311dd7c5e2ecc145080964e3169dc618b00783d42');assert.equal(sha(new URL('./public/scenes/harbor/depth.jpg',import.meta.url)),'8f15c0b2cc199b701315298d927240fcddf07e2ec07ade1fc4236db42bb931a5');
+console.log('PASS registered derived mask, inward-only coverage and untouched original source hashes');

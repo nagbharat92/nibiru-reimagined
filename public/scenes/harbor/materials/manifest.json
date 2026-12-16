@@ -1,0 +1,118 @@
+{
+  "source_downloads": {
+    "normal": "harbor_normal.jpg",
+    "albedo": "harbor_albedo.jpg",
+    "roughness": "harbor_roughness.jpg",
+    "ao": "harbor_ao.jpg"
+  },
+  "master": "public/scenes/harbor/master.jpg",
+  "materials": [
+    {
+      "name": "normal",
+      "file": "harbor_normal.jpg",
+      "sha256": "59bb1e4a8c04fc87abe53c91420d0480ad14c8118aa51e582832433f1d1a2632",
+      "size": [
+        2720,
+        1530
+      ]
+    },
+    {
+      "name": "albedo",
+      "file": "harbor_albedo.jpg",
+      "sha256": "f49cdbae9acf6c14a18803407c2d180fe05f26cb547837b2466aab8f4fac3dba",
+      "size": [
+        2720,
+        1530
+      ]
+    },
+    {
+      "name": "roughness",
+      "file": "harbor_roughness.jpg",
+      "sha256": "4068d93e943f68e9f949ba5001a759c43db82ff39b6b6d6ca5c27ebc83f65b86",
+      "size": [
+        2720,
+        1530
+      ]
+    },
+    {
+      "name": "ao",
+      "file": "harbor_ao.jpg",
+      "sha256": "117d3a5ba1d4d81c32e1a28327dd0dd42f499236c3b28227478d6f910b058824",
+      "size": [
+        2720,
+        1530
+      ]
+    }
+  ],
+  "registered_derivatives": {
+    "registered_size": [
+      1344,
+      756
+    ],
+    "derivatives": [
+      {
+        "name": "normal",
+        "source": "harbor_normal.jpg",
+        "file": "harbor_normal_1344x756.png",
+        "path": "public/scenes/harbor/materials/harbor_normal_1344x756.png",
+        "size": [
+          1344,
+          756
+        ],
+        "sha256": "a3735560a8ff6eac4d7348cb10eb8cc9a105cbf7319fc82738fb707cefdab606",
+        "matches_master_size": true
+      },
+      {
+        "name": "albedo",
+        "source": "harbor_albedo.jpg",
+        "file": "harbor_albedo_1344x756.png",
+        "path": "public/scenes/harbor/materials/harbor_albedo_1344x756.png",
+        "size": [
+          1344,
+          756
+        ],
+        "sha256": "bf41bad37c5e91a068e722f5b644927550d83276255498f63e4477653e440659",
+        "matches_master_size": true
+      },
+      {
+        "name": "roughness",
+        "source": "harbor_roughness.jpg",
+        "file": "harbor_roughness_1344x756.png",
+        "path": "public/scenes/harbor/materials/harbor_roughness_1344x756.png",
+        "size": [
+          1344,
+          756
+        ],
+        "sha256": "b689dc2f9d7e4c4ab1663d84de807f8b85054d632079fae62a32ed2b971489d4",
+        "matches_master_size": true
+      },
+      {
+        "name": "ao",
+        "source": "harbor_ao.jpg",
+        "file": "harbor_ao_1344x756.png",
+        "path": "public/scenes/harbor/materials/harbor_ao_1344x756.png",
+        "size": [
+          1344,
+          756
+        ],
+        "sha256": "5bd83f934d0e50ac398d5912e0baeabfd0535da413cb6ba620c5031c38a0f07c",
+        "matches_master_size": true
+      }
+    ],
+    "atlas": {
+      "file": "harbor_materials_atlas.png",
+      "path": "public/scenes/harbor/materials/harbor_materials_atlas.png",
+      "size": [
+        2688,
+        1512
+      ],
+      "sha256": "e901e19859cd95e987ecb13d974b81ef809c2366b564f3c919da37fda74f4fd7",
+      "layout": [
+        "albedo@0,0",
+        "normal@1344,0",
+        "roughness@0,756",
+        "ao@1344,756"
+      ]
+    }
+  }
+}

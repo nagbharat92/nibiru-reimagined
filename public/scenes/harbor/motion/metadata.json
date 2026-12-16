@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "name": "harbor_day_boat.png",
+      "sha256": "6c825f2670cfae8fc70e3181288c6433dd21159a658a8fcb1675c1a5ab518d4a"
+    },
+    {
+      "name": "harbor_day_boat_removed.png",
+      "sha256": "7997ef31466159cb63a2a9533c8d22a5144673449abe1012ccee9f1a38d4ff8e"
+    },
+    {
+      "name": "harbor_day_reassembled.png",
+      "sha256": "cab2084877db0ef75d21ba1573b7f2c64c3f14812ae0e1c6c769a62026aa6636"
+    }
+  ],
+  "preservedSources": {
+    "master.jpg": "93bbf9e179b4524080e5616311dd7c5e2ecc145080964e3169dc618b00783d42",
+    "depth.jpg": "8f15c0b2cc199b701315298d927240fcddf07e2ec07ade1fc4236db42bb931a5",
+    "water-mask.png": "ccb75e028ace7c46a33c3b965b1472687788d699859c04c64b2f2b9da4bbd46d",
+    "solid-surfaces.png": "7054432b13bbc9f85832724fe53f31b660625d90a8502dec499dfa9407f5dcef",
+    "rain-surfaces.png": "4fd0406b269f1bc43fa1d4deadd21b58e2abeebf38b80de822dd3dcc7cc3cb54",
+    "rain-exposure.png": "01bb855907f106cf779a449fa30b5783675073b25987ec1adbb478e097c2a961"
+  },
+  "scale": 1.12,
+  "boatTranslationNativePixels": [
+    -11,
+    -14
+  ],
+  "backgroundTranslation": [
+    0,
+    0
+  ],
+  "dimensions": [
+    1344,
+    756
+  ],
+  "affectedPixels": 117095,
+  "guardPixels": 2,
+  "outsideAffectedMaximumRGBChange": 0,
+  "backgroundColorOffset": [
+    1.0,
+    1.0,
+    0.0
+  ],
+  "partialAlphaPixels": 22735,
+  "originalMasterOpaquePixels": 84201,
+  "newWaterPixels": 70964,
+  "waterCorrectionPixels": 79331,
+  "alphaBounds": [
+    1025,
+    190,
+    1343,
+    755
+  ],
+  "objectDepthEstimate": 0.07450980392156858,
+  "reassembledUse": "inspection only; never a runtime environment",
+  "preparation": "original RGB in opaque boat; extracted RGB in fractional edges; localized removed-reference repair; originals untouched"
+}

@@ -1,0 +1,27 @@
+/* Shared inspector hierarchy: graphite, one aligned chevron per level, no cards. */
+#inspector .accordion{border-top:0;padding:3px 0;margin:0;min-width:0}
+#inspector .accordion>summary{display:flex;align-items:center;gap:8px;min-height:32px;list-style:none;font-size:12px;font-weight:500;color:var(--muted);line-height:1.35;padding:4px 0}
+#inspector .accordion>summary::-webkit-details-marker{display:none}
+#inspector .accordion>summary::before{content:'';display:block;flex:none;width:5px;height:5px;border-right:1.3px solid currentColor;border-bottom:1.3px solid currentColor;transform:rotate(-45deg);margin:0 3px 0 2px}
+#inspector .accordion[open]>summary::before{transform:rotate(45deg);margin-top:-3px}
+#inspector :is(#context>section>.accordion,#context>.accordion,#global>.accordion){border-top:1px solid var(--divider);padding:8px 0 10px}
+#inspector :is(#context>section>.accordion,#context>.accordion,#global>.accordion)>summary{font-size:13px;font-weight:650;letter-spacing:.01em;color:#edf0f3;min-height:34px}
+#inspector #global>.accordion{border-top:0;padding:0}
+#inspector .accordion>.accordion{margin:4px 0 0 10px;border-top:1px solid #42454a77;padding:5px 0 5px 2px}
+#inspector .accordion>.accordion>.accordion{margin-left:10px;border-top:0;padding-top:3px}
+#inspector .accordion>.accordion>.accordion>summary{font-size:11.5px;font-weight:450;color:#aeb6c1}
+#inspector .accordion .field{gap:8px;margin:10px 0}
+#inspector .accordion .slider{margin:11px 0;min-width:0}
+#inspector .accordion .slider>span{gap:8px;align-items:baseline;line-height:1.35}
+#inspector .accordion .slider output{flex:none;font-size:11px;font-variant-numeric:tabular-nums}
+#inspector .accordion p{font-size:11px;line-height:1.5;color:#aeb6c1;margin:7px 0 12px}
+#inspector .accordion .field select{min-width:0;max-width:52%;flex:none}
+#inspector .interval-value{display:flex;gap:7px;align-items:center;justify-content:flex-end;margin-top:3px;color:var(--muted);font-size:11px}
+#inspector .interval-value input{width:76px;padding:4px 6px;background:var(--control);color:inherit;border:1px solid var(--divider);border-radius:4px;font:inherit;font-variant-numeric:tabular-nums}
+#inspector .interval-control p{margin-top:6px;margin-bottom:0}
+.affected-area{pointer-events:none}
+@media(max-width:740px){#inspector .accordion>.accordion{margin-left:7px}#inspector .accordion>.accordion>.accordion{margin-left:7px}#inspector .accordion .slider>span{font-size:11.5px}#lighting .field select{width:106px}}
+
+/* Modified dots must not become a third flex item and center the control label. */
+#inspector .slider>span{position:relative}
+#inspector .slider.modified>span::before{position:absolute;left:-7px;margin-right:0}

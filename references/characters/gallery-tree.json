@@ -1,0 +1,1573 @@
+{
+  "sha": "082ba8dcf97f61259786ee6a0a58a10013f60686",
+  "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/082ba8dcf97f61259786ee6a0a58a10013f60686",
+  "tree": [
+    {
+      "path": ".editorconfig",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b7f9e3ff8ec7efe7211b867b6ecbe5fdaddfd93",
+      "size": 212,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/6b7f9e3ff8ec7efe7211b867b6ecbe5fdaddfd93"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "706dacff3068e26c5f228c0ad82a6c5ef60a6056",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/706dacff3068e26c5f228c0ad82a6c5ef60a6056"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6d3098f73282fd834cb6053b2838fc409e0ccb2b",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/6d3098f73282fd834cb6053b2838fc409e0ccb2b"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/avatar_problem.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbb1ca2d58dd30ec934be2c1532d4a76f99b0b62",
+      "size": 1626,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/bbb1ca2d58dd30ec934be2c1532d4a76f99b0b62"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb06187af76db9921a810cf372a4991a9485fc11",
+      "size": 1528,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/eb06187af76db9921a810cf372a4991a9485fc11"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a47bdc1d2182f42385ad8c93f9236431fdce4e17",
+      "size": 459,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a47bdc1d2182f42385ad8c93f9236431fdce4e17"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1f290df2509906462406010debec757b5dc2d4f",
+      "size": 629,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f1f290df2509906462406010debec757b5dc2d4f"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0698cded7f66c599291e4cf27abc303fd113bbbb",
+      "size": 656,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/0698cded7f66c599291e4cf27abc303fd113bbbb"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85f61954cdb1b4cbbe1ebc50f3fa18fed31e3f4d",
+      "size": 1037,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/85f61954cdb1b4cbbe1ebc50f3fa18fed31e3f4d"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eaf1f84bfa2d1d90d5cba76f46501fd1902e551c",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/eaf1f84bfa2d1d90d5cba76f46501fd1902e551c"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cef066f79a7f0c1a18aabad61c8bd83833638ff6",
+      "size": 1092,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/cef066f79a7f0c1a18aabad61c8bd83833638ff6"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38726e2f5c2ada51bee50954ca0c7dd9713b7609",
+      "size": 10241,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/38726e2f5c2ada51bee50954ca0c7dd9713b7609"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8fb5b9ef8325a548cabdc341fc056bb2f18878d",
+      "size": 126,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f8fb5b9ef8325a548cabdc341fc056bb2f18878d"
+    },
+    {
+      "path": ".prettierignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed3e43349025a8107439f705f6aada54cded2992",
+      "size": 197,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ed3e43349025a8107439f705f6aada54cded2992"
+    },
+    {
+      "path": ".prettierrc.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b9a2d97d0bc6a72d185368b985829b6ccde6ee4",
+      "size": 73,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/4b9a2d97d0bc6a72d185368b985829b6ccde6ee4"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfb1e968d2d2a6be338ac51b841e4a719e042b19",
+      "size": 9558,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/cfb1e968d2d2a6be338ac51b841e4a719e042b19"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "552676bddc868dc714b74cf5575a53f40fe1700a",
+      "size": 5579,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/552676bddc868dc714b74cf5575a53f40fe1700a"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05e8c3979b8a18e83e3933c4725eafdac628658b",
+      "size": 4013,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/05e8c3979b8a18e83e3933c4725eafdac628658b"
+    },
+    {
+      "path": "CREDITS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97ba4ea206635e6fa7e16863239e4b7c51dc7bab",
+      "size": 763,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/97ba4ea206635e6fa7e16863239e4b7c51dc7bab"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08b836469ae29cb1c5883bc66496fcf6918fed52",
+      "size": 1070,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/08b836469ae29cb1c5883bc66496fcf6918fed52"
+    },
+    {
+      "path": "LICENSE-ROCKETBOX.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "014b2594474909a51eaf2036dd87803717e9d37e",
+      "size": 1066,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/014b2594474909a51eaf2036dd87803717e9d37e"
+    },
+    {
+      "path": "README.de.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83c0dd3e3310eb9aea298cfb494aa1fa44f3b258",
+      "size": 28947,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/83c0dd3e3310eb9aea298cfb494aa1fa44f3b258"
+    },
+    {
+      "path": "README.es.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10616609aac2ff0381f77bc6c0349b2d7a329375",
+      "size": 29259,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/10616609aac2ff0381f77bc6c0349b2d7a329375"
+    },
+    {
+      "path": "README.fr.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a5f5c561c2833af031e9dd1faad989a5356d832",
+      "size": 30103,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/2a5f5c561c2833af031e9dd1faad989a5356d832"
+    },
+    {
+      "path": "README.hi.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bf4c6167662cfeda53914e084fd2b62970c7342",
+      "size": 45678,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/7bf4c6167662cfeda53914e084fd2b62970c7342"
+    },
+    {
+      "path": "README.id.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dadba8e9d624041d1cf679dadd5d72434718b989",
+      "size": 28351,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/dadba8e9d624041d1cf679dadd5d72434718b989"
+    },
+    {
+      "path": "README.ja.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4876200e8ff5725d62ae88b1699fca873b9625f9",
+      "size": 35118,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/4876200e8ff5725d62ae88b1699fca873b9625f9"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83bcbd38dc6c271fefb8688217cabc1663b83b0d",
+      "size": 26542,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/83bcbd38dc6c271fefb8688217cabc1663b83b0d"
+    },
+    {
+      "path": "README.pt-BR.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dd4175196e60d1b00bb17ec22286f009538aafb",
+      "size": 28824,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/5dd4175196e60d1b00bb17ec22286f009538aafb"
+    },
+    {
+      "path": "README.tr.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fef0e7a93df00d540cf3f13600d54f44b8d0a74",
+      "size": 29931,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/2fef0e7a93df00d540cf3f13600d54f44b8d0a74"
+    },
+    {
+      "path": "README.zh-Hans.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21e75ad5d50357cbb94a0d10b81da7d5c2492ed3",
+      "size": 28291,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/21e75ad5d50357cbb94a0d10b81da7d5c2492ed3"
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0a29ca64ff2dfb9edbd3b0eb594395225083a1c",
+      "size": 1334,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a0a29ca64ff2dfb9edbd3b0eb594395225083a1c"
+    },
+    {
+      "path": "demo",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "07dca04030ccb490aff2a8d94f40ca0d87c9de93",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/07dca04030ccb490aff2a8d94f40ca0d87c9de93"
+    },
+    {
+      "path": "demo/anim-screenshots.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15cce071758fdf2bc5912458d7a2f53d1ca59038",
+      "size": 3857,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/15cce071758fdf2bc5912458d7a2f53d1ca59038"
+    },
+    {
+      "path": "demo/avatars.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72676aff55b5fae7bbb6b8c5fb34b5229c3802ad",
+      "size": 6512,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/72676aff55b5fae7bbb6b8c5fb34b5229c3802ad"
+    },
+    {
+      "path": "demo/avatars.test.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cca7a754f93510342de3a778bef57639196a016c",
+      "size": 4991,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/cca7a754f93510342de3a778bef57639196a016c"
+    },
+    {
+      "path": "demo/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11344bb2b68b2c6bc448a4383345c7696aec2930",
+      "size": 15008,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/11344bb2b68b2c6bc448a4383345c7696aec2930"
+    },
+    {
+      "path": "demo/leak-test.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "970a81e240e82b1512c1b69dd2fade9b92d77470",
+      "size": 4891,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/970a81e240e82b1512c1b69dd2fade9b92d77470"
+    },
+    {
+      "path": "demo/main.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bf560d2cf01930258f11c69ffaf7b6f949fb258",
+      "size": 12298,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/6bf560d2cf01930258f11c69ffaf7b6f949fb258"
+    },
+    {
+      "path": "demo/screenshots.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33a87d9f1576a0e9493e4168a1d5dcbbb779d101",
+      "size": 2159,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/33a87d9f1576a0e9493e4168a1d5dcbbb779d101"
+    },
+    {
+      "path": "demo/showcase-screenshots.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "490c039a5a1940d2927afe616280f955fb2d4b17",
+      "size": 4227,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/490c039a5a1940d2927afe616280f955fb2d4b17"
+    },
+    {
+      "path": "demo/style.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebce3c85c51f89b423771b5b98445c2275f875d6",
+      "size": 16560,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ebce3c85c51f89b423771b5b98445c2275f875d6"
+    },
+    {
+      "path": "demo/viewer.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93dcc2c8be992d6fb61baca2e4d7c3f3263993c8",
+      "size": 24391,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/93dcc2c8be992d6fb61baca2e4d7c3f3263993c8"
+    },
+    {
+      "path": "demo/vite.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5cae2dd1403fca8b3aebeb62237a5c20657c36c",
+      "size": 5579,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f5cae2dd1403fca8b3aebeb62237a5c20657c36c"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dba8e15f43c7924b34b87eeedbfa514173b10c16",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/dba8e15f43c7924b34b87eeedbfa514173b10c16"
+    },
+    {
+      "path": "docs/api.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "579ef87fe6c34bf70a96b53e0d7beac5f3c19971",
+      "size": 17769,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/579ef87fe6c34bf70a96b53e0d7beac5f3c19971"
+    },
+    {
+      "path": "docs/catalog.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a7a8e8be506c522689d98cbb7620ce6599f5845",
+      "size": 9531,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/7a7a8e8be506c522689d98cbb7620ce6599f5845"
+    },
+    {
+      "path": "docs/demo",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa72945538cad5ea2c3876b62853fa726778484b",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/aa72945538cad5ea2c3876b62853fa726778484b"
+    },
+    {
+      "path": "docs/demo/gallery-desktop.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd016a519f306fe7c3fcbf7c16f9ebd2437c04db",
+      "size": 99221,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fd016a519f306fe7c3fcbf7c16f9ebd2437c04db"
+    },
+    {
+      "path": "docs/demo/gallery-phone.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43788540a21293dbe159317b7402850488bebff8",
+      "size": 63159,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/43788540a21293dbe159317b7402850488bebff8"
+    },
+    {
+      "path": "docs/demo/viewer-desktop.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe4459402aa05274ca526cc7aa334a45e16abb40",
+      "size": 62127,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fe4459402aa05274ca526cc7aa334a45e16abb40"
+    },
+    {
+      "path": "docs/demo/viewer-phone-controls.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f9541f2e54513e3938cd4fecc9c3d616639afde",
+      "size": 58922,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/5f9541f2e54513e3938cd4fecc9c3d616639afde"
+    },
+    {
+      "path": "docs/demo/viewer-phone.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08197f907845516b356539fd8f6ff533d67152ea",
+      "size": 42090,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/08197f907845516b356539fd8f6ff533d67152ea"
+    },
+    {
+      "path": "docs/images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "263f2e5c6151340681d03296da0cea4004d8ed7b",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/263f2e5c6151340681d03296da0cea4004d8ed7b"
+    },
+    {
+      "path": "docs/images/avatars.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad63bc4b7d93b14a5fd4efc61122669af026b95a",
+      "size": 434676,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ad63bc4b7d93b14a5fd4efc61122669af026b95a"
+    },
+    {
+      "path": "docs/images/clips.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cedc8908c0fc55ef0b83d31ee81559d46abce568",
+      "size": 1129312,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/cedc8908c0fc55ef0b83d31ee81559d46abce568"
+    },
+    {
+      "path": "docs/images/hero.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df68030ff2e1d0ec3a600709ec6b2f3fcf756b7b",
+      "size": 76418,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/df68030ff2e1d0ec3a600709ec6b2f3fcf756b7b"
+    },
+    {
+      "path": "docs/images/used-in-house-builder.webp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c41074e77addcc3583fde11f3725bb913534c467",
+      "size": 20446,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/c41074e77addcc3583fde11f3725bb913534c467"
+    },
+    {
+      "path": "docs/phase1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "584ca38841e44bbc839339fedfb57c7189715287",
+      "size": 16009,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/584ca38841e44bbc839339fedfb57c7189715287"
+    },
+    {
+      "path": "docs/phase1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d7f24401e8603daef503b74a4c2d3f1add9e1b85",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/d7f24401e8603daef503b74a4c2d3f1add9e1b85"
+    },
+    {
+      "path": "docs/phase1/Business_Female_01.mid-back.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97028e730193349f6596dd6ebe3e3f929477a004",
+      "size": 46526,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/97028e730193349f6596dd6ebe3e3f929477a004"
+    },
+    {
+      "path": "docs/phase1/Business_Female_01.mid-face.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db0b25ffc2a11720bea4864e39d97697debafc57",
+      "size": 56088,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/db0b25ffc2a11720bea4864e39d97697debafc57"
+    },
+    {
+      "path": "docs/phase1/Business_Female_01.mid.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d209b7aca503e53083871950b7355c5040c774e6",
+      "size": 47523,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/d209b7aca503e53083871950b7355c5040c774e6"
+    },
+    {
+      "path": "docs/phase1/Female_Adult_01.mid-back.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fde27d4699678efd0dc9c7be8d287e3fbb0991e4",
+      "size": 62872,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fde27d4699678efd0dc9c7be8d287e3fbb0991e4"
+    },
+    {
+      "path": "docs/phase1/Female_Adult_01.mid-face.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f32b1ee94c11a86e3f7af6b553ebe442dbbc4555",
+      "size": 57236,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f32b1ee94c11a86e3f7af6b553ebe442dbbc4555"
+    },
+    {
+      "path": "docs/phase1/Female_Adult_01.mid.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c155574c39fe975f54806d76e1219293b2bdd927",
+      "size": 52789,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/c155574c39fe975f54806d76e1219293b2bdd927"
+    },
+    {
+      "path": "docs/phase1/Male_Adult_01.mid-back.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "03393c656bde08f26bc32c34ad10c0ed38fcfe9b",
+      "size": 59131,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/03393c656bde08f26bc32c34ad10c0ed38fcfe9b"
+    },
+    {
+      "path": "docs/phase1/Male_Adult_01.mid-face.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08004f09337ebfe88fea9eeae29df0522f67e889",
+      "size": 59018,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/08004f09337ebfe88fea9eeae29df0522f67e889"
+    },
+    {
+      "path": "docs/phase1/Male_Adult_01.mid.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "177620b6b9df9409c7098193fe89bbd1bcbfb571",
+      "size": 58515,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/177620b6b9df9409c7098193fe89bbd1bcbfb571"
+    },
+    {
+      "path": "docs/phase2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1cdfc9c4e09fac268f03c071d6f28e0e3b1b8c6",
+      "size": 13613,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/d1cdfc9c4e09fac268f03c071d6f28e0e3b1b8c6"
+    },
+    {
+      "path": "docs/phase2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f860c6c1ad1fb65f910a5e91775dbce407f46ec5",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/f860c6c1ad1fb65f910a5e91775dbce407f46ec5"
+    },
+    {
+      "path": "docs/phase2/contact-sheet.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62a528ea34172b73889b124657f02f6e639d7080",
+      "size": 306575,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/62a528ea34172b73889b124657f02f6e639d7080"
+    },
+    {
+      "path": "docs/phase2/faces-anomalies.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "045bcbc7d002f2b20987e56b9d8f097d547f3301",
+      "size": 47859,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/045bcbc7d002f2b20987e56b9d8f097d547f3301"
+    },
+    {
+      "path": "docs/phase2/faces-largest.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e335be57550375aca0db47badfb34df45dab219",
+      "size": 45363,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/0e335be57550375aca0db47badfb34df45dab219"
+    },
+    {
+      "path": "docs/phase2/hair-shells.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33fbb252bd325a1b9b8528f397837cfa96fcbf60",
+      "size": 23891,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/33fbb252bd325a1b9b8528f397837cfa96fcbf60"
+    },
+    {
+      "path": "docs/phase2/low-faces.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a9b3de26748a576b70fd7288d711b98b50ad6fd",
+      "size": 59744,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/7a9b3de26748a576b70fd7288d711b98b50ad6fd"
+    },
+    {
+      "path": "docs/phase3.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6155a2a900bd0feedf748c1247717d9ef72c5bca",
+      "size": 19823,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/6155a2a900bd0feedf748c1247717d9ef72c5bca"
+    },
+    {
+      "path": "docs/phase3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ee67c2f48f8fcfaeac9b6321b9c6445de44d5b1",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/5ee67c2f48f8fcfaeac9b6321b9c6445de44d5b1"
+    },
+    {
+      "path": "docs/phase3/phone-talk-male.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c481cd342ad3ebc02937c3d7038cf743adc9fc8",
+      "size": 31416,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/9c481cd342ad3ebc02937c3d7038cf743adc9fc8"
+    },
+    {
+      "path": "docs/phase3/sit-chair-idle-bodies.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac352468285c47b188aa9aa990ed28cbdda61520",
+      "size": 24756,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ac352468285c47b188aa9aa990ed28cbdda61520"
+    },
+    {
+      "path": "docs/phase3/sit-down-chair-male.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a07e412f89aa0da647c601f2e46979b39c693f1",
+      "size": 35688,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/0a07e412f89aa0da647c601f2e46979b39c693f1"
+    },
+    {
+      "path": "docs/phase3/walk-bodies.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "533a0c7172f76cc4cdd76cd08fbb37ff24e576e5",
+      "size": 29048,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/533a0c7172f76cc4cdd76cd08fbb37ff24e576e5"
+    },
+    {
+      "path": "docs/phase3/walk-female.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62057bf68f536025ec5aeaa038b20ae0307cb619",
+      "size": 35071,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/62057bf68f536025ec5aeaa038b20ae0307cb619"
+    },
+    {
+      "path": "docs/phase3/wave-child.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0a0308eb0cbcfe301a76eb56282c0972b74ac53",
+      "size": 25835,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/b0a0308eb0cbcfe301a76eb56282c0972b74ac53"
+    },
+    {
+      "path": "docs/social",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b22917e9d2acafc0ab8e6de9a8774b664b2f7d1",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/5b22917e9d2acafc0ab8e6de9a8774b664b2f7d1"
+    },
+    {
+      "path": "docs/social/social-preview.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c66fa67a8592fe3cfb00b6b4714931696c4f855",
+      "size": 699425,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/7c66fa67a8592fe3cfb00b6b4714931696c4f855"
+    },
+    {
+      "path": "docs/wiki",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "78dc4d3df06cb75b7c2f3666d981e71e187d29de",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/78dc4d3df06cb75b7c2f3666d981e71e187d29de"
+    },
+    {
+      "path": "docs/wiki/Building-from-source.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56b3b3882731b67d0814eac2a7d9a591d2fadb54",
+      "size": 14370,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/56b3b3882731b67d0814eac2a7d9a591d2fadb54"
+    },
+    {
+      "path": "docs/wiki/FAQ.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ee7f7fad333e6adaa6d9aa7fbb6784a64fb6b1f",
+      "size": 7169,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/5ee7f7fad333e6adaa6d9aa7fbb6784a64fb6b1f"
+    },
+    {
+      "path": "docs/wiki/Face-shapes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d52605fb79541db6368308eb0a1ddd1e551c8b70",
+      "size": 7235,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/d52605fb79541db6368308eb0a1ddd1e551c8b70"
+    },
+    {
+      "path": "docs/wiki/Getting-started.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bec5851d787c64105d76552334e48e158f80a892",
+      "size": 10504,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/bec5851d787c64105d76552334e48e158f80a892"
+    },
+    {
+      "path": "docs/wiki/Home.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14e0e15bd225108d57e9166677713ec7efb6098c",
+      "size": 3636,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/14e0e15bd225108d57e9166677713ec7efb6098c"
+    },
+    {
+      "path": "docs/wiki/How-the-conversion-works.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee8b541afb026864a2804bbfbefa29bd01984db9",
+      "size": 12479,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ee8b541afb026864a2804bbfbefa29bd01984db9"
+    },
+    {
+      "path": "docs/wiki/Levels-of-detail-and-file-sizes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b2ff0afd61f3a110687dc0497d8bb5b2d1802a8",
+      "size": 6588,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/9b2ff0afd61f3a110687dc0497d8bb5b2d1802a8"
+    },
+    {
+      "path": "docs/wiki/Materials-and-rendering-tips.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "958cb60a03c25c6e0ce4f3263934bf2ac6fc819b",
+      "size": 7925,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/958cb60a03c25c6e0ce4f3263934bf2ac6fc819b"
+    },
+    {
+      "path": "docs/wiki/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aba047b7a3f08c782d6bedfb8bc9436746d25a69",
+      "size": 2112,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/aba047b7a3f08c782d6bedfb8bc9436746d25a69"
+    },
+    {
+      "path": "docs/wiki/Rig-and-animation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5621cf7553fc39626e519b2ddaea66e0f7816185",
+      "size": 14713,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/5621cf7553fc39626e519b2ddaea66e0f7816185"
+    },
+    {
+      "path": "docs/wiki/Roadmap.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eeb89a77de1066e20fd76b8942aadada22d3fa7",
+      "size": 4417,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8eeb89a77de1066e20fd76b8942aadada22d3fa7"
+    },
+    {
+      "path": "docs/wiki/The-avatar-library.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0093b40954193b77b6cc938ae03b51e21da980c6",
+      "size": 7485,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/0093b40954193b77b6cc938ae03b51e21da980c6"
+    },
+    {
+      "path": "docs/wiki/_Footer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "456a9c5dd3cb4ddd90b554c09a8d13c72ab03fe4",
+      "size": 307,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/456a9c5dd3cb4ddd90b554c09a8d13c72ab03fe4"
+    },
+    {
+      "path": "docs/wiki/_Sidebar.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "636deac4104487aca546ec9931a5be2173481f72",
+      "size": 484,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/636deac4104487aca546ec9931a5be2173481f72"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e009969e0d2ed04ac1e366a2c09dc673871657e4",
+      "size": 2128,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/e009969e0d2ed04ac1e366a2c09dc673871657e4"
+    },
+    {
+      "path": "examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e57b47cf4aa2bbbfcf8939c55b8d1380c7506bfc",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/e57b47cf4aa2bbbfcf8939c55b8d1380c7506bfc"
+    },
+    {
+      "path": "examples/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5865ebde5bd8a4d86937c7ddae2da61267fafff6",
+      "size": 4201,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/5865ebde5bd8a4d86937c7ddae2da61267fafff6"
+    },
+    {
+      "path": "examples/face-tracking",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "735ce2d78af15451b8e65a9393690887fcddb4e9",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/735ce2d78af15451b8e65a9393690887fcddb4e9"
+    },
+    {
+      "path": "examples/face-tracking/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f65b4ef764751ef86e28ac036deea2ff6c85519a",
+      "size": 2213,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f65b4ef764751ef86e28ac036deea2ff6c85519a"
+    },
+    {
+      "path": "examples/face-tracking/blendshapes.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f29abd87a054407f4c97fe8fb33abaaff4532a54",
+      "size": 3138,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f29abd87a054407f4c97fe8fb33abaaff4532a54"
+    },
+    {
+      "path": "examples/face-tracking/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8018e52677d3246e1ca16e0c7cbb77bc90c85a52",
+      "size": 2223,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8018e52677d3246e1ca16e0c7cbb77bc90c85a52"
+    },
+    {
+      "path": "examples/face-tracking/main.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae56be0f38721abc23e4978fbef8de9eb94a79d4",
+      "size": 10239,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ae56be0f38721abc23e4978fbef8de9eb94a79d4"
+    },
+    {
+      "path": "examples/face-tracking/screenshot.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37d3ccf720f102c08ea9bdca7d0b605e472b85fc",
+      "size": 35775,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/37d3ccf720f102c08ea9bdca7d0b605e472b85fc"
+    },
+    {
+      "path": "examples/plain-html",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5d817cc734d8e055d18df61ef555212f07c27213",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/5d817cc734d8e055d18df61ef555212f07c27213"
+    },
+    {
+      "path": "examples/plain-html/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dd65bc45009c9283e2f20c6ed5f5e1f353fb287",
+      "size": 1581,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/2dd65bc45009c9283e2f20c6ed5f5e1f353fb287"
+    },
+    {
+      "path": "examples/plain-html/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19704f5d0292f13e85d3733ccc89f616157ceb9d",
+      "size": 5595,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/19704f5d0292f13e85d3733ccc89f616157ceb9d"
+    },
+    {
+      "path": "examples/plain-html/screenshot.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25c1ead1ebec15701140606933584297b43f1436",
+      "size": 19934,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/25c1ead1ebec15701140606933584297b43f1436"
+    },
+    {
+      "path": "examples/react-avatar-table",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c0a3c9a100300960e7d5a26d226c14eb1b4decbd",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/c0a3c9a100300960e7d5a26d226c14eb1b4decbd"
+    },
+    {
+      "path": "examples/react-avatar-table/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab17e82ac779d8dd3b508724c9fc4f31dd04edfb",
+      "size": 8022,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ab17e82ac779d8dd3b508724c9fc4f31dd04edfb"
+    },
+    {
+      "path": "examples/react-avatar-table/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00319ef0f6033252652d4e2ae02b50401f321a5c",
+      "size": 356,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/00319ef0f6033252652d4e2ae02b50401f321a5c"
+    },
+    {
+      "path": "examples/react-avatar-table/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1680e8d6c7bc7add04d33aceea43c31361624b22",
+      "size": 45535,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/1680e8d6c7bc7add04d33aceea43c31361624b22"
+    },
+    {
+      "path": "examples/react-avatar-table/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "291a155d37cc1047da652929bced309c0428893e",
+      "size": 585,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/291a155d37cc1047da652929bced309c0428893e"
+    },
+    {
+      "path": "examples/react-avatar-table/screenshot.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d0fd609a3c17d58b2e7286cdbf527fffa6d3886",
+      "size": 134677,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/9d0fd609a3c17d58b2e7286cdbf527fffa6d3886"
+    },
+    {
+      "path": "examples/react-avatar-table/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "392054aba03e86df7cc7e7e4bea97c0d6d2469e9",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/392054aba03e86df7cc7e7e4bea97c0d6d2469e9"
+    },
+    {
+      "path": "examples/react-avatar-table/src/App.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7137148c614fe06a384244d76ab204f96831eb12",
+      "size": 10811,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/7137148c614fe06a384244d76ab204f96831eb12"
+    },
+    {
+      "path": "examples/react-avatar-table/src/AvatarPalette.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5544c3eadd57fba1c18ee5e14a4ade52504c6f1a",
+      "size": 11894,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/5544c3eadd57fba1c18ee5e14a4ade52504c6f1a"
+    },
+    {
+      "path": "examples/react-avatar-table/src/AvatarViewer.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "800fad65e5fb8072ffdf243097563247bdd556f9",
+      "size": 3392,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/800fad65e5fb8072ffdf243097563247bdd556f9"
+    },
+    {
+      "path": "examples/react-avatar-table/src/DataGridPattern.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc023461c995fd1c7ac82c5f62708e6b0ea56ac5",
+      "size": 17103,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/cc023461c995fd1c7ac82c5f62708e6b0ea56ac5"
+    },
+    {
+      "path": "examples/react-avatar-table/src/StatsPattern.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b657f21ae623d0b6dd1c527c58274c1fc5e911b",
+      "size": 8559,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8b657f21ae623d0b6dd1c527c58274c1fc5e911b"
+    },
+    {
+      "path": "examples/react-avatar-table/src/ViewerPanel.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb1c2795958fb529eb34b43fedc1441522c4859d",
+      "size": 15275,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/bb1c2795958fb529eb34b43fedc1441522c4859d"
+    },
+    {
+      "path": "examples/react-avatar-table/src/avatars.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "822661f44a83311028ccec927e800b64671d8a79",
+      "size": 8706,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/822661f44a83311028ccec927e800b64671d8a79"
+    },
+    {
+      "path": "examples/react-avatar-table/src/main.tsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed3b67f51d0aee682a5a4a2e37df2730b74a3cd8",
+      "size": 236,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/ed3b67f51d0aee682a5a4a2e37df2730b74a3cd8"
+    },
+    {
+      "path": "examples/react-avatar-table/src/styles.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bab8bf0cefcf8f8666edb68caaa9aa6d3faa75f",
+      "size": 12873,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/1bab8bf0cefcf8f8666edb68caaa9aa6d3faa75f"
+    },
+    {
+      "path": "examples/react-avatar-table/src/viewer-engine.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f803d8d46e438aab62ea9f8efd266408b456d2a0",
+      "size": 17518,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f803d8d46e438aab62ea9f8efd266408b456d2a0"
+    },
+    {
+      "path": "examples/react-avatar-table/tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ac9d0e3a062b1b879cac81df0015967e2da67fb",
+      "size": 402,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/0ac9d0e3a062b1b879cac81df0015967e2da67fb"
+    },
+    {
+      "path": "examples/react-avatar-table/vite.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b6d60dbddc3eb8c4b3969093333fdc6a3bed421",
+      "size": 3212,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8b6d60dbddc3eb8c4b3969093333fdc6a3bed421"
+    },
+    {
+      "path": "examples/react-three-fiber",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4235128c00de193f17e41155ab6a3d2ffdfc95c4",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/4235128c00de193f17e41155ab6a3d2ffdfc95c4"
+    },
+    {
+      "path": "examples/react-three-fiber/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aabfc5c035ee6415426ff0aa1e4235f430d05603",
+      "size": 2780,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/aabfc5c035ee6415426ff0aa1e4235f430d05603"
+    },
+    {
+      "path": "examples/react-three-fiber/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a19f926dd2a8d39204904ce4a7d07a2eac8db3f4",
+      "size": 809,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a19f926dd2a8d39204904ce4a7d07a2eac8db3f4"
+    },
+    {
+      "path": "examples/react-three-fiber/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e24aac3b530674568ff1fbb86713b1279dbda116",
+      "size": 37171,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/e24aac3b530674568ff1fbb86713b1279dbda116"
+    },
+    {
+      "path": "examples/react-three-fiber/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "871f4f1d11ba273c0ca4fec2478c603517fa0e62",
+      "size": 448,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/871f4f1d11ba273c0ca4fec2478c603517fa0e62"
+    },
+    {
+      "path": "examples/react-three-fiber/screenshot.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20b2a595e4ebdfd1b0f3f59e077244780db27813",
+      "size": 25426,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/20b2a595e4ebdfd1b0f3f59e077244780db27813"
+    },
+    {
+      "path": "examples/react-three-fiber/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4ef980f3b22349bd97c8a971be1d960a98d60393",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/4ef980f3b22349bd97c8a971be1d960a98d60393"
+    },
+    {
+      "path": "examples/react-three-fiber/src/App.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b95028d51f5451a1430afbb53c87d2af2d037792",
+      "size": 5393,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/b95028d51f5451a1430afbb53c87d2af2d037792"
+    },
+    {
+      "path": "examples/react-three-fiber/src/main.jsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fb91d6879b0a1f1b66d6130772c6c6cadca3e27",
+      "size": 216,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/6fb91d6879b0a1f1b66d6130772c6c6cadca3e27"
+    },
+    {
+      "path": "examples/react-three-fiber/vite.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "940a43f37bf7b3af7e9f5d50659a394329d5e525",
+      "size": 328,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/940a43f37bf7b3af7e9f5d50659a394329d5e525"
+    },
+    {
+      "path": "examples/vite-library",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3b0775d1e39a1f496d5c910ce8764dd5787a852c",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/3b0775d1e39a1f496d5c910ce8764dd5787a852c"
+    },
+    {
+      "path": "examples/vite-library/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d561dec6437847d8eb4d3744944aa52e734513b5",
+      "size": 1873,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/d561dec6437847d8eb4d3744944aa52e734513b5"
+    },
+    {
+      "path": "examples/vite-library/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88e9fd2b55b10038f604c1cb9ab93511e387e532",
+      "size": 921,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/88e9fd2b55b10038f604c1cb9ab93511e387e532"
+    },
+    {
+      "path": "examples/vite-library/main.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f596a8723300a9aad3d4636ec9c6692d6ffe1bec",
+      "size": 7094,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f596a8723300a9aad3d4636ec9c6692d6ffe1bec"
+    },
+    {
+      "path": "examples/vite-library/package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bd7f0fb923fc103a5174e7a4bd1434c676831bd",
+      "size": 27504,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/3bd7f0fb923fc103a5174e7a4bd1434c676831bd"
+    },
+    {
+      "path": "examples/vite-library/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4b3a21d8538a224bd126e0b631c25f965f54c7d",
+      "size": 321,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/b4b3a21d8538a224bd126e0b631c25f965f54c7d"
+    },
+    {
+      "path": "examples/vite-library/screenshot.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eba8e4829577cd33c36c799624c4c9036c484ff4",
+      "size": 23816,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/eba8e4829577cd33c36c799624c4c9036c484ff4"
+    },
+    {
+      "path": "examples/vite-library/vite.config.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa9ba2c289a0e0659337bb7cec563eed4f5bf4b1",
+      "size": 326,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fa9ba2c289a0e0659337bb7cec563eed4f5bf4b1"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a19a0cbbb930b895684596e9fb3730430d196703",
+      "size": 127609,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a19a0cbbb930b895684596e9fb3730430d196703"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f36d6a5782f28e92e950b2e65d1a7c1592f9b38f",
+      "size": 1395,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f36d6a5782f28e92e950b2e65d1a7c1592f9b38f"
+    },
+    {
+      "path": "pipeline",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fdd8ee915724f134c9956718aaf63291bc00be78",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/fdd8ee915724f134c9956718aaf63291bc00be78"
+    },
+    {
+      "path": "pipeline/animations.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "294a1dc6fc718fd471942c470ef9058e1b1c7de9",
+      "size": 123521,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/294a1dc6fc718fd471942c470ef9058e1b1c7de9"
+    },
+    {
+      "path": "pipeline/avatars.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcf5a28b648c0c1771d632ddf110e0a2676e449a",
+      "size": 414067,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fcf5a28b648c0c1771d632ddf110e0a2676e449a"
+    },
+    {
+      "path": "pipeline/build-anims.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3e81a00edebd70cc085c112a22864e4a4f3e98c",
+      "size": 19756,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/e3e81a00edebd70cc085c112a22864e4a4f3e98c"
+    },
+    {
+      "path": "pipeline/build.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96605aa278e9cf9902d89e5dcfae25c3996cb22e",
+      "size": 26261,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/96605aa278e9cf9902d89e5dcfae25c3996cb22e"
+    },
+    {
+      "path": "pipeline/build.test.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a394df0c889e069a7adabaed07b5e81ddd4a4ae9",
+      "size": 809,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a394df0c889e069a7adabaed07b5e81ddd4a4ae9"
+    },
+    {
+      "path": "pipeline/catalog.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fef9b410dfe8d91039c336120246ac069830c87d",
+      "size": 12358,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fef9b410dfe8d91039c336120246ac069830c87d"
+    },
+    {
+      "path": "pipeline/clips.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe645e833eb429cb46ca7af45890e6cb353a1675",
+      "size": 2596,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fe645e833eb429cb46ca7af45890e6cb353a1675"
+    },
+    {
+      "path": "pipeline/convert-anim.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c463dd6f15ae44367ddd1c08b0708e51145bc681",
+      "size": 9345,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/c463dd6f15ae44367ddd1c08b0708e51145bc681"
+    },
+    {
+      "path": "pipeline/convert.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9aaac43d27d9791408b0df255f9ec6cce69d94d",
+      "size": 20500,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a9aaac43d27d9791408b0df255f9ec6cce69d94d"
+    },
+    {
+      "path": "pipeline/download-anims.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b7f30b04b2819d1e077725f1b6091f421535ff8",
+      "size": 8018,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8b7f30b04b2819d1e077725f1b6091f421535ff8"
+    },
+    {
+      "path": "pipeline/download-anims.test.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21c6700c07aced330fa91b8a8e7ad58d438f2f15",
+      "size": 2485,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/21c6700c07aced330fa91b8a8e7ad58d438f2f15"
+    },
+    {
+      "path": "pipeline/download.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5586b8fda5df0caa77870abfa494b380987fa20",
+      "size": 8474,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a5586b8fda5df0caa77870abfa494b380987fa20"
+    },
+    {
+      "path": "pipeline/loop-seam.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59e94ace350b81152fa309450c2cb3b781ac8946",
+      "size": 4454,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/59e94ace350b81152fa309450c2cb3b781ac8946"
+    },
+    {
+      "path": "pipeline/loop-seam.test.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9f5674e16487375da664118f627c5b26b2cae16",
+      "size": 2866,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f9f5674e16487375da664118f627c5b26b2cae16"
+    },
+    {
+      "path": "pipeline/package.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f450f0a6cc36e23f651b683c1734caa29e590d38",
+      "size": 15688,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/f450f0a6cc36e23f651b683c1734caa29e590d38"
+    },
+    {
+      "path": "pipeline/paths.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e263a5686d722e8833286d68b2af00ec63a0ddd9",
+      "size": 869,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/e263a5686d722e8833286d68b2af00ec63a0ddd9"
+    },
+    {
+      "path": "pipeline/upstream.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfc73e89553dbed03f6cbf6d37309a5c12c550da",
+      "size": 205,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/bfc73e89553dbed03f6cbf6d37309a5c12c550da"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b361153529edf8d739f5929e7fb5179ba87105f9",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/b361153529edf8d739f5929e7fb5179ba87105f9"
+    },
+    {
+      "path": "scripts/publish-release.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "53c88c03f7619878255f6fa6b466c6e0a0d94462",
+      "size": 8811,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/53c88c03f7619878255f6fa6b466c6e0a0d94462"
+    },
+    {
+      "path": "scripts/readme-images.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af1f2d1f66ccce60d29adb7494fbd381b7f5724f",
+      "size": 14592,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/af1f2d1f66ccce60d29adb7494fbd381b7f5724f"
+    },
+    {
+      "path": "scripts/readme-images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a34d8cc15a77d0eb1fa2885e31c22f9e7e722063",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/a34d8cc15a77d0eb1fa2885e31c22f9e7e722063"
+    },
+    {
+      "path": "scripts/readme-images/stage.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "550c61da1298ada6eed7e3cddc791ce54f154321",
+      "size": 1255,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/550c61da1298ada6eed7e3cddc791ce54f154321"
+    },
+    {
+      "path": "scripts/readme-images/stage.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8056c4b0cc2db1c900cc6a1f44c0cf791879cf4",
+      "size": 10313,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/b8056c4b0cc2db1c900cc6a1f44c0cf791879cf4"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1d4a0186a72cdd1eaff08c8c693cb7629f822a66",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/1d4a0186a72cdd1eaff08c8c693cb7629f822a66"
+    },
+    {
+      "path": "src/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08b836469ae29cb1c5883bc66496fcf6918fed52",
+      "size": 1070,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/08b836469ae29cb1c5883bc66496fcf6918fed52"
+    },
+    {
+      "path": "src/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2557feb73f6e24f2e51a381f535ff28f1caf5bd9",
+      "size": 2095,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/2557feb73f6e24f2e51a381f535ff28f1caf5bd9"
+    },
+    {
+      "path": "src/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "231efeab756a7e0eb677c016651d93a1adc08cfd",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/231efeab756a7e0eb677c016651d93a1adc08cfd"
+    },
+    {
+      "path": "src/lib/animator.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a95e95688c7dc67fd6f38a59b166ed195f0d433d",
+      "size": 12172,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/a95e95688c7dc67fd6f38a59b166ed195f0d433d"
+    },
+    {
+      "path": "src/lib/avatar.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f0b3d79a709bf45122e44292dc6b090e0a7f27f",
+      "size": 12583,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/5f0b3d79a709bf45122e44292dc6b090e0a7f27f"
+    },
+    {
+      "path": "src/lib/clips.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bcc72485a392119b0b4c8b60aa5dac32c685a35",
+      "size": 11198,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8bcc72485a392119b0b4c8b60aa5dac32c685a35"
+    },
+    {
+      "path": "src/lib/dispose.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "819d143efe2cc4dd675d97ad11339ec6b0c1b6f5",
+      "size": 2866,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/819d143efe2cc4dd675d97ad11339ec6b0c1b6f5"
+    },
+    {
+      "path": "src/lib/index.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "954d32934dfea5d8a911fa8ece03ca8b011d0a96",
+      "size": 462,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/954d32934dfea5d8a911fa8ece03ca8b011d0a96"
+    },
+    {
+      "path": "src/lib/lod.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "249025eaa31fa95cfd1f26d931d81dfc7270ad85",
+      "size": 2345,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/249025eaa31fa95cfd1f26d931d81dfc7270ad85"
+    },
+    {
+      "path": "src/lib/names.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a3bb60fd2e2eba91d43acb7ea864ddd8e514231",
+      "size": 534,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/2a3bb60fd2e2eba91d43acb7ea864ddd8e514231"
+    },
+    {
+      "path": "src/package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d01e00eabed42e655e3ea8ea366ba785c5fe5bb",
+      "size": 1502,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/9d01e00eabed42e655e3ea8ea366ba785c5fe5bb"
+    },
+    {
+      "path": "src/test",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2fe227b7361e5541d2c617788725c8130d77bf0c",
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/trees/2fe227b7361e5541d2c617788725c8130d77bf0c"
+    },
+    {
+      "path": "src/test/animator.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2ec1e8e4d71d6c71872ee9f8c777e4c3e7c1525",
+      "size": 14099,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/d2ec1e8e4d71d6c71872ee9f8c777e4c3e7c1525"
+    },
+    {
+      "path": "src/test/avatar.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8be1aece114a8193e236268485bc2c18854f087d",
+      "size": 11251,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8be1aece114a8193e236268485bc2c18854f087d"
+    },
+    {
+      "path": "src/test/clip-rigs.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85504d007c9212d422014cdf03a0f02a4fc92ada",
+      "size": 533,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/85504d007c9212d422014cdf03a0f02a4fc92ada"
+    },
+    {
+      "path": "src/test/clips.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83379d38d2a9182157d47a3c7a96d2c306cbffdb",
+      "size": 14021,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/83379d38d2a9182157d47a3c7a96d2c306cbffdb"
+    },
+    {
+      "path": "src/test/fixture.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8619a1491bbbc7fe27c6a507e2a816a8aec9cb1f",
+      "size": 5824,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/8619a1491bbbc7fe27c6a507e2a816a8aec9cb1f"
+    },
+    {
+      "path": "src/test/lod.test.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72cf47428bf7a19b68f6f4b34928649a2e799a01",
+      "size": 2713,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/72cf47428bf7a19b68f6f4b34928649a2e799a01"
+    },
+    {
+      "path": "src/tsconfig.build.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "971f8bf1647332a6bdb93e17cd1937bfa0d4015e",
+      "size": 225,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/971f8bf1647332a6bdb93e17cd1937bfa0d4015e"
+    },
+    {
+      "path": "src/tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78d32203a21c23f667593fb42137af2fedbb4e41",
+      "size": 412,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/78d32203a21c23f667593fb42137af2fedbb4e41"
+    },
+    {
+      "path": "src/vitest.config.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa69665ca779308af444b9c788f8f2925766a9f0",
+      "size": 157,
+      "url": "https://api.github.com/repos/ch-bas/rocketbox-threejs/git/blobs/fa69665ca779308af444b9c788f8f2925766a9f0"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,208 @@
+[
+  {
+    "preset": "sunny",
+    "dimensions": [
+      1344,
+      756
+    ],
+    "sourceHashes": {
+      "harbor_sunny_master.jpg": "bd6cc8b71b953f566947b040c8ef7ad6ba3af74ea8cc9a254481b6a67c792cab",
+      "harbor_sunny_boat_removed.jpg": "9f0eec87e70de382887e3c94f596edaf6dab791e5860141add6591c0fb369d5f"
+    },
+    "masterAlignment": [
+      {
+        "patch": [
+          100,
+          160,
+          440,
+          480
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.9936
+      },
+      {
+        "patch": [
+          490,
+          210,
+          940,
+          490
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.98633
+      },
+      {
+        "patch": [
+          220,
+          430,
+          700,
+          590
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.98892
+      }
+    ],
+    "plateAlignment": [
+      {
+        "patch": [
+          100,
+          160,
+          440,
+          480
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.99969
+      },
+      {
+        "patch": [
+          490,
+          210,
+          940,
+          490
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.99957
+      },
+      {
+        "patch": [
+          220,
+          430,
+          700,
+          590
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.99961
+      }
+    ],
+    "localColorCorrection": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "outsideSupportMaximumChange": 0,
+    "opaqueBoatMaximumChange": 0,
+    "partialAlphaMeanRecompositionError": 5.813748939125068,
+    "alphaCorrection": "none: shared registered silhouette retained",
+    "guardPixels": 2
+  },
+  {
+    "preset": "golden_hour",
+    "dimensions": [
+      1344,
+      756
+    ],
+    "sourceHashes": {
+      "harbor_golden_hour_master.jpg": "eea9e09693eadb00ef4e16ece530daf9ea55c8ab685b7680a9c6144d103a3106",
+      "harbor_golden_hour_boat_removed.jpg": "08966f26b0eb23442994e225b2bbea4beec3553e9fa04b21e392efde74e51c86"
+    },
+    "masterAlignment": [
+      {
+        "patch": [
+          100,
+          160,
+          440,
+          480
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.99899
+      },
+      {
+        "patch": [
+          490,
+          210,
+          940,
+          490
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.99631
+      },
+      {
+        "patch": [
+          220,
+          430,
+          700,
+          590
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.99727
+      }
+    ],
+    "plateAlignment": [
+      {
+        "patch": [
+          100,
+          160,
+          440,
+          480
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.97973
+      },
+      {
+        "patch": [
+          490,
+          210,
+          940,
+          490
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.96587
+      },
+      {
+        "patch": [
+          220,
+          430,
+          700,
+          590
+        ],
+        "bestOffset": [
+          0,
+          0
+        ],
+        "edgeCorrelation": 0.96058
+      }
+    ],
+    "localColorCorrection": [
+      2.0,
+      2.0,
+      1.0
+    ],
+    "outsideSupportMaximumChange": 0,
+    "opaqueBoatMaximumChange": 0,
+    "partialAlphaMeanRecompositionError": 5.48100712393591,
+    "alphaCorrection": "none: shared registered silhouette retained",
+    "guardPixels": 2
+  }
+]

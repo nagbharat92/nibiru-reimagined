@@ -1,0 +1,21 @@
+{
+  "character": "Male_Adult_04",
+  "height": 1.78,
+  "walkSpeed": 1.4,
+  "runSpeed": 5,
+  "acceleration": 1.5,
+  "deceleration": 2.5,
+  "turnSpeed": 60,
+  "stepLength": 0.8,
+  "stepHeight": 0.045,
+  "stepFrequency": 1.9,
+  "dutyFactor": 0.61,
+  "pelvisObliquity": 4,
+  "armSwing": 15,
+  "speedEasing": 0.35,
+  "terrain": "Flat",
+  "lightDirection": 35,
+  "lightIntensity": 2.6,
+  "ambientIntensity": 1.1,
+  "groundShadow": true
+}
